@@ -67,9 +67,9 @@ const CONSENT_KEY = "aral:consent";
 function ConsentDialog({ onAgree }: { onAgree: () => void }) {
   const [agreed, setAgreed] = useState(false);
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#1f1e1d]/40 p-4">
       <div role="dialog" aria-modal="true" aria-labelledby="consent-title"
-        className="enter w-full max-w-[34rem] rounded-2xl border bg-card p-6 shadow-[0_24px_64px_rgba(0,0,0,0.5)]">
+        className="enter w-full max-w-[34rem] rounded-2xl border bg-card p-6 shadow-[0_24px_64px_rgba(31,30,29,0.18)]">
         <h1 id="consent-title" className="text-[18px] font-medium text-ink">Before you start</h1>
         <div className="mt-4 space-y-3 text-[14px] leading-[1.65] text-ink-2">
           <p>
@@ -218,7 +218,7 @@ function JobPicker({ value, typed, onPick, onClear }: {
           className="h-10 w-full rounded-[10px] border border-line-strong bg-raised pr-3 pl-9 text-[14px] text-ink outline-none placeholder:text-ink-3 focus:border-accent" />
 
         {open && (
-          <div className="enter absolute inset-x-0 top-[44px] z-30 overflow-hidden rounded-[10px] border border-line-strong bg-card shadow-[0_12px_32px_rgba(0,0,0,0.45)]">
+          <div className="enter absolute inset-x-0 top-[44px] z-30 overflow-hidden rounded-[10px] border border-line-strong bg-card shadow-[0_12px_32px_rgba(31,30,29,0.12)]">
             <p className="border-b px-3 py-2 text-[12px] text-ink-3">
               {q ? (suggestions.length ? "Matching jobs" : "No match yet") : `All ${jobs.length} jobs`}
             </p>
@@ -537,7 +537,7 @@ function Results({ a, typed, courses }: { a: Assessment; typed: string; courses:
               matters most, because it decides which tasks fill your working hours.
             </p>
             <p>
-              <span className="text-ink">Teal bars</span> pushed your result up. <span className="text-ink">Grey bars</span> pulled it down.
+              <span className="text-ink">Orange bars</span> pushed your result up. <span className="text-ink">Grey bars</span> pulled it down.
               A skill that pulls your result down is one we see more often among graduates whose work is less exposed. It
               doesn't prove that learning it will change your result.
             </p>

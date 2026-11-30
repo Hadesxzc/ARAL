@@ -2,48 +2,48 @@
 @plugin "@tailwindcss/typography";
 
 /*
-  ARAL design tokens — an analytics instrument.
-  Graphite surfaces carry no colour. Teal is the one accent: the result, the selected
-  state, and the three task bands (bright teal = AI can do, deep teal = AI can help,
-  graphite = needs a person).
+  ARAL design tokens — warm paper.
+  Cream surfaces, near-black ink. Clay orange is the one accent: the result, the selected
+  state, and the three task bands (clay = AI can do, light clay = AI can help,
+  sand = needs a person).
 */
 @theme {
-  --color-sidebar: #0f0f10;
-  --color-page: #141415;
-  --color-card: #19191b;
-  --color-raised: #232325;
-  --color-line: rgb(255 255 255 / 0.08);
-  --color-line-strong: rgb(255 255 255 / 0.14);
+  --color-sidebar: #f3f1ea;
+  --color-page: #faf9f5;
+  --color-card: #fffefb;
+  --color-raised: #f2efe7;
+  --color-line: rgb(31 30 29 / 0.1);
+  --color-line-strong: rgb(31 30 29 / 0.18);
 
-  --color-ink: #ededed;
-  --color-ink-2: #a1a1a6;
-  --color-ink-3: #85858b;
+  --color-ink: #1f1e1d;
+  --color-ink-2: #55544f;
+  --color-ink-3: #706f69;
 
-  --color-accent: #2fc4b2;
-  --color-accent-hover: #45d3c1;
-  --color-accent-ink: #062521;
-  --color-accent-soft: rgb(47 196 178 / 0.12);
+  --color-accent: #ae5230;
+  --color-accent-hover: #96442a;
+  --color-accent-ink: #ffffff;
+  --color-accent-soft: rgb(174 82 48 / 0.1);
 
-  --color-e1: #2fc4b2;
-  --color-e2: #1b6f66;
-  --color-e0: #3a3a3f;
-  --color-lowers: #5f5f66;
+  --color-e1: #c96442;
+  --color-e2: #ebb59d;
+  --color-e0: #e2ded3;
+  --color-lowers: #b5b1a6;
 
-  --color-danger: #e5484d;
-  --color-danger-soft: rgb(229 72 77 / 0.1);
+  --color-danger: #b4322b;
+  --color-danger-soft: rgb(180 50 43 / 0.08);
 
   /* compatibility names for any remaining shadcn component */
-  --color-background: #141415;
-  --color-foreground: #ededed;
-  --color-border: rgb(255 255 255 / 0.08);
-  --color-input: rgb(255 255 255 / 0.14);
-  --color-ring: #2fc4b2;
-  --color-primary: #2fc4b2;
-  --color-primary-foreground: #062521;
-  --color-muted: #232325;
-  --color-muted-foreground: #85858b;
-  --color-popover: #19191b;
-  --color-popover-foreground: #ededed;
+  --color-background: #faf9f5;
+  --color-foreground: #1f1e1d;
+  --color-border: rgb(31 30 29 / 0.1);
+  --color-input: rgb(31 30 29 / 0.18);
+  --color-ring: #ae5230;
+  --color-primary: #ae5230;
+  --color-primary-foreground: #ffffff;
+  --color-muted: #f2efe7;
+  --color-muted-foreground: #706f69;
+  --color-popover: #fffefb;
+  --color-popover-foreground: #1f1e1d;
 
   --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, monospace;
@@ -56,7 +56,7 @@
     border-color: var(--color-line);
   }
   html {
-    color-scheme: dark;
+    color-scheme: light;
     -webkit-text-size-adjust: 100%;
   }
   body {
@@ -68,7 +68,7 @@
     -webkit-font-smoothing: antialiased;
   }
   ::selection {
-    background: rgb(47 196 178 / 0.3);
+    background: rgb(193 95 60 / 0.2);
   }
   :focus-visible {
     outline: 2px solid var(--color-accent);
@@ -89,7 +89,7 @@
   }
   .scroll-thin {
     scrollbar-width: thin;
-    scrollbar-color: rgb(255 255 255 / 0.14) transparent;
+    scrollbar-color: rgb(31 30 29 / 0.18) transparent;
   }
 }
 

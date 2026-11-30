@@ -11,7 +11,7 @@ The logo is the word **aral** in a custom geometric lowercase. The first **a** w
 | Primary logo (dark backgrounds) | `final/aral-wordmark-reversed.svg` |
 | One colour | `final/aral-wordmark-black.svg`, `final/aral-wordmark-white.svg` |
 | Stacked (splash, cover, square spaces) | `final/aral-stacked.svg`, `final/aral-stacked-reversed.svg` |
-| Symbol (the single **a**) | `final/aral-symbol.svg`, `-reversed`, `-black`, `-white`, `-mono-0e7c70` |
+| Symbol (the single **a**) | `final/aral-symbol.svg`, `-reversed`, `-black`, `-white`, `-mono-c15f3c` |
 | Small-size symbol (under 32 px) | `final/aral-symbol-small.svg` (wedge fills the counter, no gap) |
 | App icon / tile | `final/aral-app-icon.svg`, `final/aral-symbol-on-tile.svg` |
 | Web icons | `web/` — favicon.ico, favicon.svg, PNGs, `site.webmanifest`, `head-snippet.html` |
@@ -21,13 +21,14 @@ The logo is the word **aral** in a custom geometric lowercase. The first **a** w
 ## Colour
 | Name | HEX | RGB | CMYK (approx.) | Pantone (nearest, verify on swatch) | Use |
 |---|---|---|---|---|---|
-| Ink | `#0F0F10` | 15 15 16 | 0 0 0 94 | Black 6 C | Letters on light; tile background |
-| Paper | `#EDEDED` | 237 237 237 | 0 0 0 7 | Cool Gray 1 C | Letters on dark |
-| Teal | `#2FC4B2` | 47 196 178 | 76 0 9 23 | 3265 C | Wedge on dark (8.8:1 on Ink) |
-| Deep teal | `#0E7C70` | 14 124 112 | 89 0 10 51 | 7716 C | Wedge on light (5.1:1 on white) |
+| Ink | `#1F1E1D` | 31 30 29 | 0 3 6 88 | Black 7 C | Letters on light; tile background |
+| Paper | `#FAF9F5` | 250 249 245 | 0 0 2 2 | 11-0602 TCX (Snow White) | Letters on dark; app background |
+| Clay | `#D97757` | 217 119 87 | 0 45 60 15 | 7416 C | Wedge on dark (5.3:1 on Ink) |
+| Deep clay | `#C15F3C` | 193 95 60 | 0 51 69 24 | 7585 C | Wedge on light (4.2:1 on white) |
 
-Do not use the bright Teal on white: it has only 2.2:1 contrast. Use Deep teal there instead.
-Teal matches the app's `--color-accent` and the `e1` exposure colour in the charts.
+Do not use the bright Clay on white for small marks: it has only 3.1:1 contrast. Use Deep clay there instead.
+Clay matches the `e1` exposure colour in the charts. App text and buttons use a slightly darker `#AE5230`
+so small text reaches 4.5:1 on the cream background.
 
 ## Clear space and minimum size
 - **Clear space:** keep a margin equal to the **diameter of the a's counter** (the white circle) on every side.
@@ -39,7 +40,7 @@ SIL Open Font License), medium for headings and regular for body.
 
 ## Don't
 - Change the share in the wedge, animate it as a real value, or put a different number in it. The logo is a sign, not a chart.
-- Recolour the letters teal, or the wedge any colour other than Teal / Deep teal / the letter colour.
+- Recolour the letters clay, or the wedge any colour other than Clay / Deep clay / the letter colour.
 - Retype "aral" in a font, uppercase it, stretch it, add effects, shadows or outlines.
 - Place the colour logo on busy photos or mid-tones; use the one-colour version instead.
 - Use the stacked lockup and the wordmark together on the same surface.

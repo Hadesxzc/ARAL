@@ -45,7 +45,7 @@ function NavItem({ href, label, icon: Icon, onClick }: { href: string; label: st
       onClick={onClick}
       className={cn(
         "flex h-8 items-center gap-2.5 rounded-lg px-2.5 text-[13px] transition-colors duration-150",
-        active ? "bg-raised text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]" : "text-ink-2 hover:bg-raised/60 hover:text-ink",
+        active ? "bg-raised text-ink" : "text-ink-2 hover:bg-raised/60 hover:text-ink",
       )}
     >
       <Icon size={16} strokeWidth={1.5} className={active ? "text-accent" : "text-ink-3"} />
@@ -131,7 +131,7 @@ const SIZES = {
 };
 const VARIANTS = {
   primary: "bg-accent text-accent-ink hover:bg-accent-hover",
-  secondary: "bg-raised text-ink border border-line-strong hover:bg-[#2a2a2d] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]",
+  secondary: "bg-raised text-ink border border-line-strong hover:bg-[#e9e5da]",
   ghost: "text-ink-2 hover:bg-raised hover:text-ink",
 };
 

@@ -6,7 +6,7 @@
   "criteria": "Success: avoids AI clichés (robots, brains, nodes), holds at 16 px, works in one colour, ties directly to what the system measures.",
   "industry": "education",
   "nav": ["Workspace", "Programs", "Model", "Method"],
-  "brand_color": "#0E7C70",
+  "brand_color": "#C15F3C",
   "greyscale": false,
   "designer": "ARAL thesis team",
   "round": 2,
@@ -17,7 +17,7 @@
       "lockup": "final/aral-wordmark.svg",
       "symbol_on_tile": "final/aral-symbol-on-tile.svg",
       "lockup_on_dark": "final/aral-wordmark-reversed.svg",
-      "tile_color": "#0F0F10",
+      "tile_color": "#1F1E1D",
       "idea": "The counter of the second a holds a 40% wedge: a share of working time, the exact thing ARAL measures.",
       "rationale": [
         "Name and idea are one shape, with no separate symbol to explain",
