@@ -1,232 +1,160 @@
-import { Link } from "wouter";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Separator } from "@/components/ui/separator";
+import type { ReactNode } from "react";
+import { Page, Card } from "@/components/site";
+import { TaskBand } from "@/components/exposure";
 
-const TEAM = [
-  { role: "Lead Researcher", name: "Gasmen, Kenneth R." },
-  { role: "Developer", name: "Ignacio, John Jomer R." },
-  { role: "Data Analysis", name: "Maddara, Darren Bjorn P." },
-  { role: "Developer", name: "Tarayao, Mark Daniel B." },
+const PHASES = [
+  {
+    n: "1",
+    title: "Dataset construction",
+    objective: "Objective 1",
+    text: "Survey graduates of the 30 programs (2021 to 2025, at least 50 per program). Each respondent picks their O*NET occupation, marks the tasks they do, and splits a typical week among them. Link O*NET to PSOC 2022 through SOC 2018, SOC 2010, and ISCO-08. Build each program's checklist from its CMO.",
+  },
+  {
+    n: "2",
+    title: "Model development and validation",
+    objective: "Objective 2",
+    text: "Train Random Forest on POARD, compare it with ridge regression and gradient boosting, test against three baselines, and apply SHAP to separate competency contributions from program and occupation.",
+  },
+  {
+    n: "3",
+    title: "System development",
+    objective: "Objective 3",
+    text: "React TypeScript frontend, Python FastAPI backend, SHAP explainer and gap analyzer, and a recommendation service limited to a curated catalog. Built in two-week Scrum sprints.",
+  },
+  {
+    n: "4",
+    title: "Evaluation",
+    objective: "Objective 4",
+    text: "Functional tests for every use case, a System Usability Scale pilot with 20 graduates (usable at a mean of 68 or higher), and an expert review of 60 gap and course pairs (relevant at a mean of 4 or higher).",
+  },
 ];
 
-const TECH_STACK = [
-  { layer: "Frontend", tech: "React + TypeScript + Vite" },
-  { layer: "Backend", tech: "Python (FastAPI)" },
-  { layer: "ML Model", tech: "scikit-learn (Random Forest Regressor)" },
-  { layer: "Explainability", tech: "SHAP Python library" },
-  { layer: "AI Recommendations", tech: "Google Gemini 2.5 Flash API" },
-  { layer: "Database", tech: "PostgreSQL" },
-  { layer: "Dataset", tech: "POARD (Philippine Occupation-Automation Reference Dataset)" },
-];
-
-export default function About() {
+function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <div className="min-h-screen bg-background">
-      {/* Nav */}
-      <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-sm">A</span>
-            </div>
-            <span className="font-bold text-primary">ARAL</span>
-          </Link>
-          <nav className="flex items-center gap-6">
-            <Link href="/" className="text-sm text-muted-foreground hover:text-foreground">Home</Link>
-            <Link href="/admin" className="text-sm text-muted-foreground hover:text-foreground">Research</Link>
-            <Link href="/assessment">
-              <Button size="sm">Start Assessment</Button>
-            </Link>
-          </nav>
-        </div>
+    <section className="grid gap-4 border-t py-10 lg:grid-cols-[16rem_1fr] lg:gap-16">
+      <h2 className="text-[17px] font-medium text-ink">{title}</h2>
+      <div className="max-w-[44rem] space-y-4 leading-[1.7] text-ink-2">{children}</div>
+    </section>
+  );
+}
+
+export default function Method() {
+  return (
+    <Page className="pb-16">
+      <header className="enter pt-8 pb-8">
+        <p className="text-sm text-ink-3">Design Science Research · Peffers et al.</p>
+        <h1 className="mt-2 max-w-[44rem] text-[24px] font-medium leading-[1.25]">How ARAL works</h1>
+        <p className="mt-4 max-w-[44rem] text-[17px] leading-[1.6] text-ink-2">
+          ARAL is the artifact of the study and the means of answering its questions. The work runs in four phases,
+          each tied to one specific objective. When an evaluation check is not met, the work returns to the phase that
+          needs revision.
+        </p>
       </header>
 
-      <div className="max-w-4xl mx-auto px-6 py-12">
-        {/* Hero */}
-        <div className="mb-12">
-          <Badge className="mb-4">Research Documentation</Badge>
-          <h1 className="text-3xl font-bold text-foreground mb-4">About ARAL</h1>
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            ARAL (<em>Automation Risk Assessment for Lokalized graduates</em>) is a full-stack academic research system developed at 
-            the University of Saint Louis Tuguegarao. It predicts how vulnerable a Filipino college graduate's career is to 
-            AI and automation, explains the prediction using SHAP, identifies skill gaps against CHED CMO standards, and 
-            recommends free online courses for upskilling.
+      <ol className="grid gap-px overflow-hidden rounded-2xl border bg-line md:grid-cols-2 lg:grid-cols-4">
+        {PHASES.map((p) => (
+          <li key={p.n} className="bg-card p-5">
+            <div className="flex items-baseline justify-between">
+              <span className="num text-sm text-ink-3">Phase {p.n}</span>
+              <span className="text-[13px] text-ink-3">{p.objective}</span>
+            </div>
+            <h3 className="mt-3 font-medium text-ink">{p.title}</h3>
+            <p className="mt-2 text-sm leading-[1.6] text-ink-2">{p.text}</p>
+          </li>
+        ))}
+      </ol>
+
+      <div className="mt-10">
+        <Section title="The score">
+          <p>
+            Automation vulnerability is the share of a graduate's working time spent on tasks exposed to large
+            language models. It measures exposure, not the likelihood of losing a job.
           </p>
-        </div>
-
-        <Separator className="mb-12" />
-
-        {/* Problem */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">The Problem</h2>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {[
-              { stat: "1 in 3", desc: "Filipino workers are highly exposed to automation (IMF, 2025)" },
-              { stat: "800,000+", desc: "Graduates enter the workforce annually without personalized risk signals" },
-              { stat: "11 years", desc: "Average CHED curriculum update cycle (EDCOM II, 2026)" },
-              { stat: "0", desc: "Existing tools providing localized, data-driven career risk assessment for PH graduates" },
-            ].map((item) => (
-              <Card key={item.stat} className="border">
-                <CardContent className="p-5">
-                  <div className="text-2xl font-bold text-primary mb-1">{item.stat}</div>
-                  <p className="text-sm text-muted-foreground">{item.desc}</p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </section>
-
-        {/* Dataset */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">POARD — The Dataset</h2>
-          <Card className="border mb-4">
-            <CardContent className="p-6">
-              <p className="font-semibold text-foreground mb-2">Philippine Occupation-Automation Reference Dataset</p>
-              <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                POARD is an original research contribution — it does not exist publicly. It was constructed by the research 
-                team in four steps: (1) extracting O*NET 29.0 task data and Frey & Osborne automation probability scores, 
-                (2) applying a SOC → ISCO-08 → PSOC 2022 crosswalk for Philippine occupation codes, (3) integrating survey 
-                data from 1,000 Filipino graduate respondents, and (4) computing a localized vulnerability score per respondent.
-              </p>
-              <div className="bg-muted rounded-lg p-4 font-mono text-xs text-foreground">
-                <p className="text-muted-foreground mb-2">// Vulnerability score formula:</p>
-                <p>vulnerability_score = &Sigma; (task_weight_filipino[i] &times; automation_probability_onet[i])</p>
-              </div>
-            </CardContent>
+          <Card className="p-5">
+            <p className="num text-ink">V<sub>i</sub> = Σ<sub>k</sub> w<sub>ik</sub> · e<sub>k</sub></p>
+            <p className="mt-2 text-sm">
+              w<sub>ik</sub> is the share of respondent i's working time on task k, rescaled to sum to 1 after time
+              under other tasks is removed. Respondents with more than 30% under other tasks are excluded.
+            </p>
+            <ul className="mt-4 space-y-2 text-sm">
+              <li className="flex items-center gap-3"><TaskBand level="E1" code /> AI can do it: directly exposed, e = 1</li>
+              <li className="flex items-center gap-3"><TaskBand level="E2" code /> AI can help: exposed only with extra software built on an LLM, e = 0.5</li>
+              <li className="flex items-center gap-3"><TaskBand level="E0" code /> Needs a person: not exposed, e = 0</li>
+            </ul>
           </Card>
-          <p className="text-sm text-muted-foreground">
-            Each respondent provided their degree program, job title (mapped to PSOC 2022), task time distribution across 
-            13 O*NET task categories (summing to 100%), and binary skill proficiency ratings for all CHED CMO competencies 
-            relevant to their program.
+          <p>
+            This is the β measure of Eloundou et al. Because exposure labels differ across the models that produce
+            them, every score is also computed with α (E1 only), γ (E1 and E2 equal), and GPT-4 labels in place of
+            the human labels.
           </p>
-        </section>
+        </Section>
 
-        {/* ML Model */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">Machine Learning Model</h2>
-          <div className="grid sm:grid-cols-3 gap-4 mb-6">
-            {[
-              { metric: "RMSE", value: "< 0.10", desc: "Root Mean Squared Error" },
-              { metric: "MAE", value: "< 0.08", desc: "Mean Absolute Error" },
-              { metric: "R\u00B2", value: "> 0.75", desc: "Coefficient of Determination" },
-            ].map((m) => (
-              <Card key={m.metric} className="border text-center">
-                <CardContent className="p-5">
-                  <div className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1">{m.metric}</div>
-                  <div className="text-2xl font-bold text-primary mb-1">{m.value}</div>
-                  <div className="text-xs text-muted-foreground">{m.desc}</div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-          <p className="text-sm text-muted-foreground leading-relaxed">
-            The model is a Random Forest Regressor (200 estimators, stratified 80/20 train-test split by degree program) 
-            trained to predict a continuous vulnerability score between 0.0 and 1.0. Input features include degree program 
-            (one-hot encoded), task time distributions across 13 categories, and approximately 60 binary skill indicators 
-            derived from CHED CMO competencies.
+        <Section title="Model inputs">
+          <p>
+            Three groups of features: the degree program, the PSOC occupation, and the rating of each competency.
+            Occupations with fewer than five training respondents are merged into their PSOC sub-major group. A
+            competency that is not on a respondent's checklist is marked by a not-applicable indicator, never coded as 0.
           </p>
-        </section>
-
-        {/* SHAP */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">SHAP Explainability</h2>
-          <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-            ARAL uses SHapley Additive exPlanations (SHAP) to provide interpretable, individualized explanations for 
-            each prediction. A TreeExplainer is applied to the trained Random Forest model to compute per-feature SHAP 
-            values that reveal which skills and tasks push the vulnerability score up or down.
+          <p>
+            Three versions are trained to test whether the ratings matter: program and occupation only, program and
+            competencies only, and all features. If the ratings add little, the interface says so.
           </p>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {[
-              { title: "Per-user explanation", desc: "Individual SHAP waterfall showing the top risk and protective factors for each respondent." },
-              { title: "Global feature importance", desc: "Aggregated SHAP summary identifying the most impactful features across all 1,000 respondents." },
-              { title: "Per-program analysis", desc: "Degree-program-specific SHAP aggregation for curriculum gap analysis." },
-              { title: "Curriculum gap detection", desc: "Protective skills with negative SHAP are cross-referenced against CHED CMOs to identify design vs. implementation gaps." },
-            ].map((item) => (
-              <div key={item.title} className="p-4 bg-muted/40 rounded-lg border">
-                <p className="font-medium text-sm text-foreground mb-1">{item.title}</p>
-                <p className="text-xs text-muted-foreground">{item.desc}</p>
-              </div>
-            ))}
-          </div>
-        </section>
+        </Section>
 
-        {/* Risk levels */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">Risk Level Classification</h2>
-          <div className="space-y-3">
-            {[
-              { level: "Low", range: "0.00 – 0.29", color: "#22c55e", desc: "Career has low exposure to automation based on current skills and tasks." },
-              { level: "Moderate", range: "0.30 – 0.49", color: "#f59e0b", desc: "Some tasks are automatable; targeted upskilling can reduce risk." },
-              { level: "High", range: "0.50 – 0.69", color: "#f97316", desc: "Significant automation exposure; key protective skills may be missing." },
-              { level: "Very High", range: "0.70 – 1.00", color: "#ef4444", desc: "High vulnerability; immediate upskilling in protective skills is recommended." },
-            ].map((r) => (
-              <div key={r.level} className="flex items-start gap-4 p-4 border rounded-lg">
-                <div className="w-3 h-3 rounded-full mt-1 flex-shrink-0" style={{ backgroundColor: r.color }} />
-                <div>
-                  <span className="font-semibold text-sm text-foreground">{r.level}</span>
-                  <span className="text-muted-foreground text-sm ml-2">{r.range}</span>
-                  <p className="text-xs text-muted-foreground mt-1">{r.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+        <Section title="Explanation and gaps">
+          <p>
+            SHAP values split each estimate among the inputs. The program's one-hot columns are summed into one
+            contribution and the occupation's into another, so competency contributions are shown on their own.
+          </p>
+          <p>
+            A competency is associated with lower exposure when its SHAP values fall as its ratings rise. A gap is such
+            a competency rated 2 or lower, below working proficiency. Gaps are ranked by how far the graduate's SHAP
+            value sits above the mean for respondents who rated it 4 or 5.
+          </p>
+        </Section>
 
-        {/* Tech Stack */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">Technical Stack</h2>
-          <div className="border rounded-lg overflow-hidden">
-            {TECH_STACK.map((t, i) => (
-              <div key={t.layer} className={`flex items-center px-5 py-3 ${i !== TECH_STACK.length - 1 ? "border-b" : ""}`}>
-                <div className="w-40 text-sm font-medium text-muted-foreground">{t.layer}</div>
-                <div className="text-sm text-foreground">{t.tech}</div>
-              </div>
-            ))}
-          </div>
-        </section>
+        <Section title="Recommendations">
+          <p>
+            The backend sends Gemini the ranked gaps, the degree program, and the PSOC occupation title, together with
+            the catalog courses tagged to those gaps. Gemini picks up to three per gap and explains each. Any course ID
+            that was not sent is rejected. If the request fails, times out after 15 seconds, hits its quota, or returns
+            no valid course, ARAL fills the gap from a fixed fallback list and labels it.
+          </p>
+        </Section>
 
-        {/* CHED CMO */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">CHED CMO References</h2>
-          <div className="space-y-2 text-sm">
-            {[
-              { program: "BS Accountancy", cmo: "CMO No. 3 s. 2007 as amended" },
-              { program: "BS Business Administration", cmo: "CMO No. 17 s. 2017" },
-              { program: "BS Information Technology", cmo: "CMO No. 25 s. 2015" },
-              { program: "BS Computer Science", cmo: "CMO No. 25 s. 2015" },
-              { program: "Bachelor of Elementary Education", cmo: "CMO No. 74 s. 2017" },
-              { program: "BS Nursing", cmo: "CMO No. 14 s. 2009" },
-            ].map((item) => (
-              <div key={item.program} className="flex items-center justify-between py-2 border-b last:border-0">
-                <span className="font-medium text-foreground">{item.program}</span>
-                <span className="text-muted-foreground text-xs">{item.cmo}</span>
-              </div>
-            ))}
-          </div>
-        </section>
+        <Section title="Privacy">
+          <p>
+            ARAL asks for no name or contact details. Assessments are processed in memory and returned to the browser;
+            nothing is stored. Logs keep only counts of errors, rejected course IDs, and fallback events. The typed job
+            title is never sent to Gemini. Survey data follow the Data Privacy Act of 2012 and are reported only for
+            groups of at least five respondents.
+          </p>
+        </Section>
 
-        {/* Team */}
-        <section className="mb-12">
-          <h2 className="text-xl font-bold text-foreground mb-4">Research Team</h2>
-          <div className="border rounded-lg overflow-hidden">
-            {TEAM.map((member, i) => (
-              <div key={member.name} className={`flex items-center px-5 py-4 ${i !== TEAM.length - 1 ? "border-b" : ""}`}>
-                <div className="w-44 text-sm text-muted-foreground">{member.role}</div>
-                <div className="text-sm font-medium text-foreground">{member.name}</div>
-              </div>
-            ))}
-          </div>
-          <p className="text-xs text-muted-foreground mt-3">University of Saint Louis Tuguegarao — College Research</p>
-        </section>
+        <Section title="Limitations">
+          <p>
+            POARD comes from a non-probability quota sample and describes the graduates who answer, not all Filipino
+            graduates. Time shares and competency ratings are self-reported. Crosswalk links that are not one-to-one
+            add error, which is checked with an alternative mapping. The evaluation does not measure whether users
+            interpret the explanations correctly or whether recommendations change employment outcomes.
+          </p>
+          <p>
+            This prototype runs on simulated survey responses built on the real O*NET 27.2 tasks and Eloundou et al.
+            labels. It covers 55 of the 456 PSOC unit groups, and the CMO references are still being verified.
+          </p>
+        </Section>
 
-        <div className="text-center">
-          <Link href="/assessment">
-            <Button size="lg">Take the ARAL Assessment</Button>
-          </Link>
-        </div>
+        <Section title="Data sources">
+          <ul className="list-disc space-y-1 pl-5 text-sm">
+            <li>Eloundou, Manning, Mishkin, and Rock, GPTs are GPTs, Science 384 (2024), task-level labels</li>
+            <li>National Center for O*NET Development, O*NET 27.2 database and crosswalks</li>
+            <li>Philippine Statistics Authority, PSOC 2022</li>
+            <li>U.S. Bureau of Labor Statistics, SOC 2010 to 2018 and ISCO-08 crosswalks</li>
+            <li>Commission on Higher Education, CMOs on policies, standards, and guidelines</li>
+            <li>World Economic Forum, The Future of Jobs Report 2025</li>
+          </ul>
+        </Section>
       </div>
-    </div>
+    </Page>
   );
 }

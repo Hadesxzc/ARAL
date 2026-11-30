@@ -1,21 +1,18 @@
 #!/usr/bin/env bash
+# Build the reference data, simulate POARD, and train the model if needed, then serve the API.
 set -e
+cd "$(dirname "${BASH_SOURCE[0]}")"
+PY="${PYTHON:-python3}"
 
-BACKEND_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-cd "$BACKEND_DIR"
-
-echo "=== ARAL Backend Startup ==="
-
-# Train model if not already trained
-MODEL_FILE="model/aral_model.pkl"
-if [ ! -f "$MODEL_FILE" ]; then
-  echo "Training ARAL model (first run — takes ~30s)..."
-  python3 -c "from model.train import train_and_save; train_and_save()"
-  echo "Model training complete."
-else
-  echo "Model already trained — skipping."
+if [ ! -f data/reference/occupations.json ]; then
+  "$PY" -m pipeline.reference
+fi
+if [ ! -f data/poard.csv ] || [ ! -f data/poard_task_shares.csv ]; then
+  "$PY" -m pipeline.simulate_poard
+fi
+if [ ! -f model/aral_model.joblib ]; then
+  echo "Training (about 2 minutes)..."
+  "$PY" -m pipeline.train
 fi
 
-# Start the FastAPI server
-echo "Starting ARAL FastAPI server on port ${PORT:-8080}..."
-exec python3 -m uvicorn main:app --host 0.0.0.0 --port "${PORT:-8080}" --reload
+exec "$PY" -m uvicorn main:app --host 0.0.0.0 --port "${PORT:-8080}"

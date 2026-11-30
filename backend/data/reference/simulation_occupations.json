@@ -1,0 +1,154 @@
+{
+ "program_occupations": {
+  "bs-accountancy": {
+   "2411": 5,
+   "4311": 3,
+   "2413": 1,
+   "4211": 1
+  },
+  "bs-business-administration": {
+   "2421": 2,
+   "2423": 2,
+   "2431": 2,
+   "4110": 2,
+   "3322": 2,
+   "4211": 1
+  },
+  "bs-marketing-management": {
+   "2431": 4,
+   "3322": 3,
+   "5223": 1,
+   "5244": 1,
+   "2432": 1
+  },
+  "bs-information-technology": {
+   "3512": 3,
+   "2514": 2,
+   "2513": 2,
+   "2522": 2,
+   "2529": 1
+  },
+  "bs-computer-science": {
+   "2512": 4,
+   "2514": 2,
+   "2511": 2,
+   "2521": 1,
+   "3512": 1
+  },
+  "bs-computer-engineering": {
+   "2152": 3,
+   "2512": 2,
+   "2522": 2,
+   "3512": 2
+  },
+  "bachelor-of-elementary-education": {
+   "2341": 8,
+   "2351": 1
+  },
+  "bachelor-of-secondary-education": {
+   "2330": 8,
+   "2351": 1
+  },
+  "bs-nursing": {
+   "2221": 9,
+   "3212": 1
+  },
+  "bs-pharmacy": {
+   "2262": 6,
+   "3213": 2,
+   "3322": 2
+  },
+  "bs-medical-technology": {
+   "3212": 7,
+   "3141": 2
+  },
+  "bs-physical-therapy": {
+   "2264": 8,
+   "2221": 1
+  },
+  "bs-psychology": {
+   "2423": 4,
+   "2634": 3,
+   "2635": 1
+  },
+  "bs-social-work": {
+   "2635": 6,
+   "3412": 3
+  },
+  "ab-communication": {
+   "2642": 3,
+   "2432": 3,
+   "2431": 2,
+   "2166": 2
+  },
+  "bs-tourism-management": {
+   "4221": 4,
+   "4224": 3,
+   "5131": 1
+  },
+  "bs-hospitality-management": {
+   "4224": 3,
+   "5131": 3,
+   "3434": 3
+  },
+  "bs-civil-engineering": {
+   "2142": 9
+  },
+  "bs-electrical-engineering": {
+   "2151": 8,
+   "2152": 1
+  },
+  "bs-mechanical-engineering": {
+   "2144": 8,
+   "2141": 1
+  },
+  "bs-electronics-engineering": {
+   "2152": 7,
+   "3512": 2
+  },
+  "bs-industrial-engineering": {
+   "2141": 6,
+   "2421": 2
+  },
+  "bs-chemical-engineering": {
+   "2145": 7,
+   "2133": 1
+  },
+  "bs-architecture": {
+   "2161": 8,
+   "2166": 1
+  },
+  "bs-criminology": {
+   "5412": 6,
+   "3355": 3
+  },
+  "bs-legal-management": {
+   "3411": 6,
+   "2421": 1,
+   "2423": 1
+  },
+  "bs-agriculture": {
+   "2132": 4,
+   "3142": 4
+  },
+  "bs-environmental-science": {
+   "2133": 7,
+   "3141": 1
+  },
+  "bs-food-technology": {
+   "2145": 6,
+   "3141": 2
+  },
+  "bs-biology": {
+   "3141": 4,
+   "2131": 3,
+   "3212": 2
+  }
+ },
+ "off_field": {
+  "4222": 0.09,
+  "4110": 0.04,
+  "5223": 0.02,
+  "3322": 0.02
+ }
+}

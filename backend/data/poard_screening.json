@@ -1,0 +1,11 @@
+{
+ "raw": 2340,
+ "duplicate": 16,
+ "too_fast": 35,
+ "failed_attention_check": 81,
+ "psoc_not_linked_to_selected_onet": 41,
+ "other_tasks_over_30_percent": 84,
+ "valid": 2083,
+ "valid_per_program_min": 61,
+ "simulated": true
+}

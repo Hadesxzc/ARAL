@@ -1,0 +1,524 @@
+[
+ {
+  "onet_code": "19-1029.04",
+  "onet_title": "Biologists",
+  "psoc_code": "2131",
+  "psoc_title": "Biologists, botanists, zoologists and related professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "19-1013.00",
+  "onet_title": "Soil and Plant Scientists",
+  "psoc_code": "2132",
+  "psoc_title": "Farming, forestry and fisheries advisers",
+  "disputed": true,
+  "alternative_psoc": "2131",
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "19-2041.00",
+  "onet_title": "Environmental Scientists and Specialists, Including Health",
+  "psoc_code": "2133",
+  "psoc_title": "Environmental protection professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "17-2112.00",
+  "onet_title": "Industrial Engineers",
+  "psoc_code": "2141",
+  "psoc_title": "Industrial and production engineers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "17-2051.00",
+  "onet_title": "Civil Engineers",
+  "psoc_code": "2142",
+  "psoc_title": "Civil engineers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "17-2141.00",
+  "onet_title": "Mechanical Engineers",
+  "psoc_code": "2144",
+  "psoc_title": "Mechanical engineers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "17-2041.00",
+  "onet_title": "Chemical Engineers",
+  "psoc_code": "2145",
+  "psoc_title": "Chemical engineers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "19-1012.00",
+  "onet_title": "Food Scientists and Technologists",
+  "psoc_code": "2145",
+  "psoc_title": "Chemical engineers",
+  "disputed": true,
+  "alternative_psoc": "2131",
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "17-2071.00",
+  "onet_title": "Electrical Engineers",
+  "psoc_code": "2151",
+  "psoc_title": "Electrical engineers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "17-2072.00",
+  "onet_title": "Electronics Engineers, Except Computer",
+  "psoc_code": "2152",
+  "psoc_title": "Electronics engineers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "17-2061.00",
+  "onet_title": "Computer Hardware Engineers",
+  "psoc_code": "2152",
+  "psoc_title": "Electronics engineers",
+  "disputed": true,
+  "alternative_psoc": "2523",
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "17-1011.00",
+  "onet_title": "Architects, Except Landscape and Naval",
+  "psoc_code": "2161",
+  "psoc_title": "Building architects",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "27-1024.00",
+  "onet_title": "Graphic Designers",
+  "psoc_code": "2166",
+  "psoc_title": "Graphic and multimedia designers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "29-1141.00",
+  "onet_title": "Registered Nurses",
+  "psoc_code": "2221",
+  "psoc_title": "Nursing professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "29-1051.00",
+  "onet_title": "Pharmacists",
+  "psoc_code": "2262",
+  "psoc_title": "Pharmacists",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "29-1123.00",
+  "onet_title": "Physical Therapists",
+  "psoc_code": "2264",
+  "psoc_title": "Physiotherapists",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "25-2031.00",
+  "onet_title": "Secondary School Teachers, Except Special and Career/Technical Education",
+  "psoc_code": "2330",
+  "psoc_title": "Secondary education teachers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "25-2021.00",
+  "onet_title": "Elementary School Teachers, Except Special Education",
+  "psoc_code": "2341",
+  "psoc_title": "Primary school teachers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "25-9031.00",
+  "onet_title": "Instructional Coordinators",
+  "psoc_code": "2351",
+  "psoc_title": "Education methods specialists",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "13-2011.00",
+  "onet_title": "Accountants and Auditors",
+  "psoc_code": "2411",
+  "psoc_title": "Accountants",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "13-2051.00",
+  "onet_title": "Financial and Investment Analysts",
+  "psoc_code": "2413",
+  "psoc_title": "Financial analysts",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "13-1111.00",
+  "onet_title": "Management Analysts",
+  "psoc_code": "2421",
+  "psoc_title": "Management and organization analysts",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "13-1071.00",
+  "onet_title": "Human Resources Specialists",
+  "psoc_code": "2423",
+  "psoc_title": "Personnel and careers professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "21-1012.00",
+  "onet_title": "Educational, Guidance, and Career Counselors and Advisors",
+  "psoc_code": "2423",
+  "psoc_title": "Personnel and careers professionals",
+  "disputed": true,
+  "alternative_psoc": "2359",
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "13-1161.00",
+  "onet_title": "Market Research Analysts and Marketing Specialists",
+  "psoc_code": "2431",
+  "psoc_title": "Advertising and marketing professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "27-3031.00",
+  "onet_title": "Public Relations Specialists",
+  "psoc_code": "2432",
+  "psoc_title": "Public relations professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "15-1211.00",
+  "onet_title": "Computer Systems Analysts",
+  "psoc_code": "2511",
+  "psoc_title": "Systems analysts",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "15-1252.00",
+  "onet_title": "Software Developers",
+  "psoc_code": "2512",
+  "psoc_title": "Software developers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "15-1254.00",
+  "onet_title": "Web Developers",
+  "psoc_code": "2513",
+  "psoc_title": "Web and multimedia developers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "15-1251.00",
+  "onet_title": "Computer Programmers",
+  "psoc_code": "2514",
+  "psoc_title": "Applications programmers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "15-1242.00",
+  "onet_title": "Database Administrators",
+  "psoc_code": "2521",
+  "psoc_title": "Database designers and administrators",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "15-1244.00",
+  "onet_title": "Network and Computer Systems Administrators",
+  "psoc_code": "2522",
+  "psoc_title": "Systems administrators",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "15-1212.00",
+  "onet_title": "Information Security Analysts",
+  "psoc_code": "2529",
+  "psoc_title": "Database and network professionals not elsewhere classified",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "19-3032.00",
+  "onet_title": "Industrial-Organizational Psychologists",
+  "psoc_code": "2634",
+  "psoc_title": "Psychologists",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "21-1021.00",
+  "onet_title": "Child, Family, and School Social Workers",
+  "psoc_code": "2635",
+  "psoc_title": "Social work and counselling professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "27-3023.00",
+  "onet_title": "News Analysts, Reporters, and Journalists",
+  "psoc_code": "2642",
+  "psoc_title": "Journalists",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "19-4021.00",
+  "onet_title": "Biological Technicians",
+  "psoc_code": "3141",
+  "psoc_title": "Life science technicians (excluding medical)",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "19-4012.00",
+  "onet_title": "Agricultural Technicians",
+  "psoc_code": "3142",
+  "psoc_title": "Agricultural technicians",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "29-2011.00",
+  "onet_title": "Medical and Clinical Laboratory Technologists",
+  "psoc_code": "3212",
+  "psoc_title": "Medical and pathology laboratory technicians",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "29-2052.00",
+  "onet_title": "Pharmacy Technicians",
+  "psoc_code": "3213",
+  "psoc_title": "Pharmaceutical technicians and assistants",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "41-4012.00",
+  "onet_title": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+  "psoc_code": "3322",
+  "psoc_title": "Commercial sales representatives",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "33-3021.00",
+  "onet_title": "Detectives and Criminal Investigators",
+  "psoc_code": "3355",
+  "psoc_title": "Police inspectors and detectives",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "23-2011.00",
+  "onet_title": "Paralegals and Legal Assistants",
+  "psoc_code": "3411",
+  "psoc_title": "Legal and related associate professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "21-1093.00",
+  "onet_title": "Social and Human Service Assistants",
+  "psoc_code": "3412",
+  "psoc_title": "Social work associate professionals",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "35-1011.00",
+  "onet_title": "Chefs and Head Cooks",
+  "psoc_code": "3434",
+  "psoc_title": "Chefs",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "15-1232.00",
+  "onet_title": "Computer User Support Specialists",
+  "psoc_code": "3512",
+  "psoc_title": "Information and communications technology user support technicians",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "43-9061.00",
+  "onet_title": "Office Clerks, General",
+  "psoc_code": "4110",
+  "psoc_title": "General office clerks",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "43-6014.00",
+  "onet_title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+  "psoc_code": "4120",
+  "psoc_title": "Secretaries (general)",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "43-3071.00",
+  "onet_title": "Tellers",
+  "psoc_code": "4211",
+  "psoc_title": "Bank tellers and related clerks",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "41-3041.00",
+  "onet_title": "Travel Agents",
+  "psoc_code": "4221",
+  "psoc_title": "Travel consultants and clerks",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "43-4051.00",
+  "onet_title": "Customer Service Representatives",
+  "psoc_code": "4222",
+  "psoc_title": "Contact centre information clerks",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "43-4081.00",
+  "onet_title": "Hotel, Motel, and Resort Desk Clerks",
+  "psoc_code": "4224",
+  "psoc_title": "Hotel receptionists",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "43-4171.00",
+  "onet_title": "Receptionists and Information Clerks",
+  "psoc_code": "4226",
+  "psoc_title": "Receptionists (general)",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "43-3031.00",
+  "onet_title": "Bookkeeping, Accounting, and Auditing Clerks",
+  "psoc_code": "4311",
+  "psoc_title": "Accounting and bookkeeping clerks",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "35-3031.00",
+  "onet_title": "Waiters and Waitresses",
+  "psoc_code": "5131",
+  "psoc_title": "Waiters",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "41-2031.00",
+  "onet_title": "Retail Salespersons",
+  "psoc_code": "5223",
+  "psoc_title": "Shop sales assistants",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "41-9041.00",
+  "onet_title": "Telemarketers",
+  "psoc_code": "5244",
+  "psoc_title": "Contact centre salespersons",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ },
+ {
+  "onet_code": "33-3051.00",
+  "onet_title": "Police and Sheriff's Patrol Officers",
+  "psoc_code": "5412",
+  "psoc_title": "Police officers",
+  "disputed": false,
+  "alternative_psoc": null,
+  "chain": "O*NET-SOC 2019 -> SOC 2018 -> SOC 2010 -> ISCO-08 -> PSOC 2022"
+ }
+]

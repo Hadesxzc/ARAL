@@ -1,40 +1,37 @@
-import { Switch, Route, Router as WouterRouter } from "wouter";
+import { Switch, Route, Redirect, Router as WouterRouter } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { Toaster } from "@/components/ui/toaster";
-import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
-import Home from "@/pages/home";
-import Assessment from "@/pages/assessment";
-import Results from "@/pages/results";
-import About from "@/pages/about";
-import Admin from "@/pages/admin";
+import Workspace from "@/pages/workspace";
+import Jobs from "@/pages/jobs";
+import Programs from "@/pages/programs";
+import Method from "@/pages/about";
+import Model from "@/pages/model";
 
-const queryClient = new QueryClient();
+const queryClient = new QueryClient({ defaultOptions: { queries: { staleTime: 5 * 60_000, retry: 1 } } });
 
 function Router() {
   return (
     <Switch>
-      <Route path="/" component={Home} />
-      <Route path="/assessment" component={Assessment} />
-      <Route path="/results" component={Results} />
-      <Route path="/about" component={About} />
-      <Route path="/admin" component={Admin} />
+      <Route path="/" component={Workspace} />
+      <Route path="/jobs" component={Jobs} />
+      <Route path="/programs" component={Programs} />
+      <Route path="/model" component={Model} />
+      <Route path="/method" component={Method} />
+      <Route path="/assessment"><Redirect to="/" /></Route>
+      <Route path="/results"><Redirect to="/" /></Route>
+      <Route path="/about"><Redirect to="/method" /></Route>
+      <Route path="/admin"><Redirect to="/model" /></Route>
       <Route component={NotFound} />
     </Switch>
   );
 }
 
-function App() {
+export default function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <Router />
-        </WouterRouter>
-        <Toaster />
-      </TooltipProvider>
+      <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+        <Router />
+      </WouterRouter>
     </QueryClientProvider>
   );
 }
-
-export default App;

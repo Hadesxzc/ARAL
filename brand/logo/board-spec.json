@@ -1,0 +1,31 @@
+{
+  "brand": "ARAL",
+  "tagline": "Know how much of your work AI can speed up, and what to learn next",
+  "brief": "A thesis prototype that estimates how much of a Filipino graduate's working time is exposed to large language models, explains why, and recommends courses. The identity should feel clear, honest and measured, not alarmist or robotic.",
+  "adjectives": ["clear", "honest", "measured", "Filipino"],
+  "criteria": "Success: avoids AI clichés (robots, brains, nodes), holds at 16 px, works in one colour, ties directly to what the system measures.",
+  "industry": "education",
+  "nav": ["Workspace", "Programs", "Model", "Method"],
+  "brand_color": "#0E7C70",
+  "greyscale": false,
+  "designer": "ARAL thesis team",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Share Counter",
+      "symbol": "final/aral-symbol.svg",
+      "lockup": "final/aral-wordmark.svg",
+      "symbol_on_tile": "final/aral-symbol-on-tile.svg",
+      "lockup_on_dark": "final/aral-wordmark-reversed.svg",
+      "tile_color": "#0F0F10",
+      "idea": "The counter of the second a holds a 40% wedge: a share of working time, the exact thing ARAL measures.",
+      "rationale": [
+        "Name and idea are one shape, with no separate symbol to explain",
+        "The single a is the favicon and app icon and stays legible at 16 px",
+        "The teal wedge matches the exposure colour already used in the app's charts"
+      ]
+    }
+  ],
+  "recommendation": "Share Counter: lowercase geometric wordmark, ink plus one teal accent that marks the measured share.",
+  "next_steps": ["Swap the app favicon for the new icon set", "Use the wordmark on the thesis cover and defence slides", "Run a trademark search before any public launch"]
+}

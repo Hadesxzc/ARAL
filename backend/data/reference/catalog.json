@@ -1,0 +1,5535 @@
+[
+ {
+  "id": "c-ai-everyone",
+  "title": "AI For Everyone",
+  "provider": "Coursera (DeepLearning.AI)",
+  "url": "https://www.coursera.org/learn/ai-for-everyone",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_ai_big_data",
+   "wef_tech_literacy"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-elements-ai",
+  "title": "Elements of AI",
+  "provider": "University of Helsinki",
+  "url": "https://www.elementsofai.com/",
+  "cost": "Free",
+  "competencies": [
+   "wef_ai_big_data",
+   "wef_curiosity"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-google-data",
+  "title": "Google Data Analytics Professional Certificate",
+  "provider": "Coursera (Google)",
+  "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+  "cost": "Paid, financial aid available",
+  "competencies": [
+   "wef_ai_big_data",
+   "wef_analytical_thinking"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-cisco-cyber",
+  "title": "Introduction to Cybersecurity",
+  "provider": "Cisco Networking Academy",
+  "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+  "cost": "Free",
+  "competencies": [
+   "wef_networks_cybersecurity",
+   "wef_tech_literacy"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-google-cyber",
+  "title": "Google Cybersecurity Professional Certificate",
+  "provider": "Coursera (Google)",
+  "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+  "cost": "Paid, financial aid available",
+  "competencies": [
+   "wef_networks_cybersecurity"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-cs50",
+  "title": "CS50's Introduction to Computer Science",
+  "provider": "edX (Harvard University)",
+  "url": "https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_tech_literacy",
+   "wef_analytical_thinking"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-creative",
+  "title": "Creative Thinking: Techniques and Tools for Success",
+  "provider": "Coursera (Imperial College London)",
+  "url": "https://www.coursera.org/learn/creative-thinking-techniques-and-tools-for-success",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_creative_thinking"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-mindshift",
+  "title": "Mindshift: Break Through Obstacles to Learning",
+  "provider": "Coursera (McMaster University)",
+  "url": "https://www.coursera.org/learn/mindshift",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_resilience",
+   "wef_curiosity"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-learning",
+  "title": "Learning How to Learn",
+  "provider": "Coursera (Deep Teaching Solutions)",
+  "url": "https://www.coursera.org/learn/learning-how-to-learn",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_curiosity",
+   "common_field_developments"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-motivate",
+  "title": "Inspiring and Motivating Individuals",
+  "provider": "Coursera (University of Michigan)",
+  "url": "https://www.coursera.org/learn/motivate-people-teams",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_leadership",
+   "wef_talent_management"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-influence",
+  "title": "Influencing People",
+  "provider": "Coursera (University of Michigan)",
+  "url": "https://www.coursera.org/learn/influencing-people",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_leadership"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-talent",
+  "title": "Managing Talent",
+  "provider": "Coursera (University of Michigan)",
+  "url": "https://www.coursera.org/learn/managing-talent",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_talent_management"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-decisions",
+  "title": "Data-driven Decision Making",
+  "provider": "Coursera (PwC)",
+  "url": "https://www.coursera.org/learn/decision-making",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_analytical_thinking"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-arguments",
+  "title": "Think Again I: How to Understand Arguments",
+  "provider": "Coursera (Duke University)",
+  "url": "https://www.coursera.org/learn/understanding-arguments",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_analytical_thinking",
+   "common_ethical_responsibility"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-sustain",
+  "title": "Introduction to Sustainability",
+  "provider": "Coursera (University of Illinois)",
+  "url": "https://www.coursera.org/learn/sustainability",
+  "cost": "Free to audit",
+  "competencies": [
+   "wef_environmental_stewardship"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-teamwork",
+  "title": "Teamwork Skills: Communicating Effectively in Groups",
+  "provider": "Coursera (University of Colorado Boulder)",
+  "url": "https://www.coursera.org/learn/teamwork-skills-effective-communication",
+  "cost": "Free to audit",
+  "competencies": [
+   "common_multidisciplinary_teams",
+   "common_comm_english"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-biz-english",
+  "title": "Business English Communication Skills",
+  "provider": "Coursera (University of Washington)",
+  "url": "https://www.coursera.org/specializations/business-english",
+  "cost": "Free to audit",
+  "competencies": [
+   "common_comm_english"
+  ],
+  "curated": true
+ },
+ {
+  "id": "c-tesda",
+  "title": "TESDA Online Program course list",
+  "provider": "TESDA Online Program",
+  "url": "https://e-tesda.gov.ph/",
+  "cost": "Free",
+  "competencies": [
+   "wef_tech_literacy",
+   "common_work_independently"
+  ],
+  "curated": true
+ },
+ {
+  "id": "s-coursera-common_comm_filipino",
+  "title": "Search Coursera for Communicate effectively in Filipino, orally and in writing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Communicate+effectively+in+Filipino%2C+orally+and+in+writing",
+  "cost": "Varies",
+  "competencies": [
+   "common_comm_filipino"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-common_comm_filipino",
+  "title": "Search edX for Communicate effectively in Filipino, orally and in writing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Communicate+effectively+in+Filipino%2C+orally+and+in+writing",
+  "cost": "Varies",
+  "competencies": [
+   "common_comm_filipino"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-common_filipino_heritage",
+  "title": "Search Coursera for Preserve and promote Filipino historical and cultural heritage courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Preserve+and+promote+Filipino+historical+and+cultural+heritage",
+  "cost": "Varies",
+  "competencies": [
+   "common_filipino_heritage"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-common_filipino_heritage",
+  "title": "Search edX for Preserve and promote Filipino historical and cultural heritage courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Preserve+and+promote+Filipino+historical+and+cultural+heritage",
+  "cost": "Varies",
+  "competencies": [
+   "common_filipino_heritage"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_fin_accounting",
+  "title": "Search Coursera for Financial Accounting courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Financial+Accounting",
+  "cost": "Varies",
+  "competencies": [
+   "skill_fin_accounting"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_fin_accounting",
+  "title": "Search edX for Financial Accounting courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Financial+Accounting",
+  "cost": "Varies",
+  "competencies": [
+   "skill_fin_accounting"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_taxation",
+  "title": "Search Coursera for Philippine Taxation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Philippine+Taxation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_taxation"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_taxation",
+  "title": "Search edX for Philippine Taxation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Philippine+Taxation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_taxation"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_auditing",
+  "title": "Search Coursera for Auditing and Assurance courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Auditing+and+Assurance",
+  "cost": "Varies",
+  "competencies": [
+   "skill_auditing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_auditing",
+  "title": "Search edX for Auditing and Assurance courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Auditing+and+Assurance",
+  "cost": "Varies",
+  "competencies": [
+   "skill_auditing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_cost_mgmt_acctg",
+  "title": "Search Coursera for Cost and Management Accounting courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Cost+and+Management+Accounting",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cost_mgmt_acctg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_cost_mgmt_acctg",
+  "title": "Search edX for Cost and Management Accounting courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Cost+and+Management+Accounting",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cost_mgmt_acctg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_bookkeeping",
+  "title": "Search Coursera for Bookkeeping and Recording courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Bookkeeping+and+Recording",
+  "cost": "Varies",
+  "competencies": [
+   "skill_bookkeeping"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_bookkeeping",
+  "title": "Search edX for Bookkeeping and Recording courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Bookkeeping+and+Recording",
+  "cost": "Varies",
+  "competencies": [
+   "skill_bookkeeping"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_business_law",
+  "title": "Search Coursera for Business Law and Taxation Ethics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Business+Law+and+Taxation+Ethics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_business_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_business_law",
+  "title": "Search edX for Business Law and Taxation Ethics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Business+Law+and+Taxation+Ethics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_business_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_pfrs_gaap",
+  "title": "Search Coursera for PFRS / IFRS Application courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=PFRS+%2F+IFRS+Application",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pfrs_gaap"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_pfrs_gaap",
+  "title": "Search edX for PFRS / IFRS Application courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=PFRS+%2F+IFRS+Application",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pfrs_gaap"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_data_analytics_acctg",
+  "title": "Search Coursera for Data Analytics for Accountants courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Data+Analytics+for+Accountants",
+  "cost": "Varies",
+  "competencies": [
+   "skill_data_analytics_acctg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_data_analytics_acctg",
+  "title": "Search edX for Data Analytics for Accountants courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Data+Analytics+for+Accountants",
+  "cost": "Varies",
+  "competencies": [
+   "skill_data_analytics_acctg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_marketing",
+  "title": "Search Coursera for Marketing Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Marketing+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_marketing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_marketing",
+  "title": "Search edX for Marketing Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Marketing+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_marketing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_hrm",
+  "title": "Search Coursera for Human Resource Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Human+Resource+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hrm"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_hrm",
+  "title": "Search edX for Human Resource Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Human+Resource+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hrm"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_operations_mgmt",
+  "title": "Search Coursera for Operations Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Operations+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_operations_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_operations_mgmt",
+  "title": "Search edX for Operations Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Operations+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_operations_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_business_comm",
+  "title": "Search Coursera for Business Communication courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Business+Communication",
+  "cost": "Varies",
+  "competencies": [
+   "skill_business_comm"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_business_comm",
+  "title": "Search edX for Business Communication courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Business+Communication",
+  "cost": "Varies",
+  "competencies": [
+   "skill_business_comm"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_financial_mgmt",
+  "title": "Search Coursera for Financial Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Financial+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_financial_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_financial_mgmt",
+  "title": "Search edX for Financial Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Financial+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_financial_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_entrepreneurship",
+  "title": "Search Coursera for Entrepreneurship and Innovation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Entrepreneurship+and+Innovation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_entrepreneurship"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_entrepreneurship",
+  "title": "Search edX for Entrepreneurship and Innovation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Entrepreneurship+and+Innovation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_entrepreneurship"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_strategic_mgmt",
+  "title": "Search Coursera for Strategic Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Strategic+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_strategic_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_strategic_mgmt",
+  "title": "Search edX for Strategic Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Strategic+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_strategic_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_biz_research",
+  "title": "Search Coursera for Business Research Methods courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Business+Research+Methods",
+  "cost": "Varies",
+  "competencies": [
+   "skill_biz_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_biz_research",
+  "title": "Search edX for Business Research Methods courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Business+Research+Methods",
+  "cost": "Varies",
+  "competencies": [
+   "skill_biz_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_market_research",
+  "title": "Search Coursera for Market Research courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Market+Research",
+  "cost": "Varies",
+  "competencies": [
+   "skill_market_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_market_research",
+  "title": "Search edX for Market Research courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Market+Research",
+  "cost": "Varies",
+  "competencies": [
+   "skill_market_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_digital_mktg",
+  "title": "Search Coursera for Digital Marketing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Digital+Marketing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_digital_mktg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_digital_mktg",
+  "title": "Search edX for Digital Marketing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Digital+Marketing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_digital_mktg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_brand_mgmt",
+  "title": "Search Coursera for Brand Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Brand+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_brand_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_brand_mgmt",
+  "title": "Search edX for Brand Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Brand+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_brand_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_consumer_behavior_mktg",
+  "title": "Search Coursera for Consumer Behavior courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Consumer+Behavior",
+  "cost": "Varies",
+  "competencies": [
+   "skill_consumer_behavior_mktg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_consumer_behavior_mktg",
+  "title": "Search edX for Consumer Behavior courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Consumer+Behavior",
+  "cost": "Varies",
+  "competencies": [
+   "skill_consumer_behavior_mktg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_sales_mgmt",
+  "title": "Search Coursera for Sales Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Sales+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_sales_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_sales_mgmt",
+  "title": "Search edX for Sales Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Sales+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_sales_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_mktg_analytics",
+  "title": "Search Coursera for Marketing Analytics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Marketing+Analytics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mktg_analytics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_mktg_analytics",
+  "title": "Search edX for Marketing Analytics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Marketing+Analytics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mktg_analytics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_integrated_mktg_comm",
+  "title": "Search Coursera for Integrated Marketing Communications courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Integrated+Marketing+Communications",
+  "cost": "Varies",
+  "competencies": [
+   "skill_integrated_mktg_comm"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_integrated_mktg_comm",
+  "title": "Search edX for Integrated Marketing Communications courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Integrated+Marketing+Communications",
+  "cost": "Varies",
+  "competencies": [
+   "skill_integrated_mktg_comm"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_ecommerce",
+  "title": "Search Coursera for E-Commerce and Digital Commerce courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=E-Commerce+and+Digital+Commerce",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ecommerce"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_ecommerce",
+  "title": "Search edX for E-Commerce and Digital Commerce courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=E-Commerce+and+Digital+Commerce",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ecommerce"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_programming_it",
+  "title": "Search Coursera for Programming and Software Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Programming+and+Software+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_programming_it"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_programming_it",
+  "title": "Search edX for Programming and Software Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Programming+and+Software+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_programming_it"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_database",
+  "title": "Search Coursera for Database Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Database+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_database"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_database",
+  "title": "Search edX for Database Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Database+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_database"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_networking",
+  "title": "Search Coursera for Network Administration courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Network+Administration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_networking"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_networking",
+  "title": "Search edX for Network Administration courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Network+Administration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_networking"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_web_dev",
+  "title": "Search Coursera for Web Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Web+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_web_dev"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_web_dev",
+  "title": "Search edX for Web Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Web+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_web_dev"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_cybersecurity_it",
+  "title": "Search Coursera for Cybersecurity courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Cybersecurity",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cybersecurity_it"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_cybersecurity_it",
+  "title": "Search edX for Cybersecurity courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Cybersecurity",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cybersecurity_it"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_cloud",
+  "title": "Search Coursera for Cloud Computing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Cloud+Computing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cloud"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_cloud",
+  "title": "Search edX for Cloud Computing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Cloud+Computing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cloud"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_systems_analysis",
+  "title": "Search Coursera for Systems Analysis and Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Systems+Analysis+and+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_systems_analysis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_systems_analysis",
+  "title": "Search edX for Systems Analysis and Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Systems+Analysis+and+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_systems_analysis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_it_project_mgmt",
+  "title": "Search Coursera for IT Project Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=IT+Project+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_it_project_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_it_project_mgmt",
+  "title": "Search edX for IT Project Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=IT+Project+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_it_project_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_algorithms",
+  "title": "Search Coursera for Algorithms and Data Structures courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Algorithms+and+Data+Structures",
+  "cost": "Varies",
+  "competencies": [
+   "skill_algorithms"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_algorithms",
+  "title": "Search edX for Algorithms and Data Structures courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Algorithms+and+Data+Structures",
+  "cost": "Varies",
+  "competencies": [
+   "skill_algorithms"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_software_eng",
+  "title": "Search Coursera for Software Engineering courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Software+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_software_eng"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_software_eng",
+  "title": "Search edX for Software Engineering courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Software+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_software_eng"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_ml_ai",
+  "title": "Search Coursera for Machine Learning and AI courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Machine+Learning+and+AI",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ml_ai"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_ml_ai",
+  "title": "Search edX for Machine Learning and AI courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Machine+Learning+and+AI",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ml_ai"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_mobile_dev",
+  "title": "Search Coursera for Mobile Application Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Mobile+Application+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mobile_dev"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_mobile_dev",
+  "title": "Search edX for Mobile Application Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Mobile+Application+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mobile_dev"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_os",
+  "title": "Search Coursera for Operating Systems courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Operating+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_os"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_os",
+  "title": "Search edX for Operating Systems courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Operating+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_os"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_computer_arch",
+  "title": "Search Coursera for Computer Architecture courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Computer+Architecture",
+  "cost": "Varies",
+  "competencies": [
+   "skill_computer_arch"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_computer_arch",
+  "title": "Search edX for Computer Architecture courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Computer+Architecture",
+  "cost": "Varies",
+  "competencies": [
+   "skill_computer_arch"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_research_cs",
+  "title": "Search Coursera for Research Methods in CS courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Research+Methods+in+CS",
+  "cost": "Varies",
+  "competencies": [
+   "skill_research_cs"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_research_cs",
+  "title": "Search edX for Research Methods in CS courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Research+Methods+in+CS",
+  "cost": "Varies",
+  "competencies": [
+   "skill_research_cs"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_fullstack",
+  "title": "Search Coursera for Full Stack Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Full+Stack+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_fullstack"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_fullstack",
+  "title": "Search edX for Full Stack Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Full+Stack+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_fullstack"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_computer_org",
+  "title": "Search Coursera for Computer Organization and Architecture courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Computer+Organization+and+Architecture",
+  "cost": "Varies",
+  "competencies": [
+   "skill_computer_org"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_computer_org",
+  "title": "Search edX for Computer Organization and Architecture courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Computer+Organization+and+Architecture",
+  "cost": "Varies",
+  "competencies": [
+   "skill_computer_org"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_embedded_ce",
+  "title": "Search Coursera for Embedded Systems courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Embedded+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_embedded_ce"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_embedded_ce",
+  "title": "Search edX for Embedded Systems courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Embedded+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_embedded_ce"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_dsp",
+  "title": "Search Coursera for Digital Signal Processing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Digital+Signal+Processing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_dsp"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_dsp",
+  "title": "Search edX for Digital Signal Processing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Digital+Signal+Processing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_dsp"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_vlsi",
+  "title": "Search Coursera for VLSI Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=VLSI+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_vlsi"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_vlsi",
+  "title": "Search edX for VLSI Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=VLSI+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_vlsi"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_computer_networks",
+  "title": "Search Coursera for Computer Networks courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Computer+Networks",
+  "cost": "Varies",
+  "competencies": [
+   "skill_computer_networks"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_computer_networks",
+  "title": "Search edX for Computer Networks courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Computer+Networks",
+  "cost": "Varies",
+  "competencies": [
+   "skill_computer_networks"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_real_time_systems",
+  "title": "Search Coursera for Real-Time and Fault-Tolerant Systems courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Real-Time+and+Fault-Tolerant+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_real_time_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_real_time_systems",
+  "title": "Search edX for Real-Time and Fault-Tolerant Systems courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Real-Time+and+Fault-Tolerant+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_real_time_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_firmware",
+  "title": "Search Coursera for Firmware Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Firmware+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_firmware"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_firmware",
+  "title": "Search edX for Firmware Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Firmware+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_firmware"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_hardware_testing",
+  "title": "Search Coursera for Hardware Testing and Validation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Hardware+Testing+and+Validation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hardware_testing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_hardware_testing",
+  "title": "Search edX for Hardware Testing and Validation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Hardware+Testing+and+Validation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hardware_testing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_lesson_plan",
+  "title": "Search Coursera for Lesson Planning and Delivery courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Lesson+Planning+and+Delivery",
+  "cost": "Varies",
+  "competencies": [
+   "skill_lesson_plan"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_lesson_plan",
+  "title": "Search edX for Lesson Planning and Delivery courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Lesson+Planning+and+Delivery",
+  "cost": "Varies",
+  "competencies": [
+   "skill_lesson_plan"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_classroom_mgmt",
+  "title": "Search Coursera for Classroom Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Classroom+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_classroom_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_classroom_mgmt",
+  "title": "Search edX for Classroom Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Classroom+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_classroom_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_curriculum_dev",
+  "title": "Search Coursera for Curriculum Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Curriculum+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_curriculum_dev"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_curriculum_dev",
+  "title": "Search edX for Curriculum Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Curriculum+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_curriculum_dev"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_educ_assessment",
+  "title": "Search Coursera for Educational Assessment courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Educational+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_educ_assessment"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_educ_assessment",
+  "title": "Search edX for Educational Assessment courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Educational+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_educ_assessment"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_child_dev",
+  "title": "Search Coursera for Child Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Child+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_child_dev"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_child_dev",
+  "title": "Search edX for Child Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Child+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_child_dev"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_inclusive_educ",
+  "title": "Search Coursera for Inclusive Education courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Inclusive+Education",
+  "cost": "Varies",
+  "competencies": [
+   "skill_inclusive_educ"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_inclusive_educ",
+  "title": "Search edX for Inclusive Education courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Inclusive+Education",
+  "cost": "Varies",
+  "competencies": [
+   "skill_inclusive_educ"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_edtech",
+  "title": "Search Coursera for Educational Technology Integration courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Educational+Technology+Integration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_edtech"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_edtech",
+  "title": "Search edX for Educational Technology Integration courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Educational+Technology+Integration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_edtech"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_comm_engagement",
+  "title": "Search Coursera for Community Engagement courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Community+Engagement",
+  "cost": "Varies",
+  "competencies": [
+   "skill_comm_engagement"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_comm_engagement",
+  "title": "Search edX for Community Engagement courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Community+Engagement",
+  "cost": "Varies",
+  "competencies": [
+   "skill_comm_engagement"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_subject_spec",
+  "title": "Search Coursera for Subject Area Specialization courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Subject+Area+Specialization",
+  "cost": "Varies",
+  "competencies": [
+   "skill_subject_spec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_subject_spec",
+  "title": "Search edX for Subject Area Specialization courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Subject+Area+Specialization",
+  "cost": "Varies",
+  "competencies": [
+   "skill_subject_spec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_curriculum_sec",
+  "title": "Search Coursera for Curriculum Planning courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Curriculum+Planning",
+  "cost": "Varies",
+  "competencies": [
+   "skill_curriculum_sec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_curriculum_sec",
+  "title": "Search edX for Curriculum Planning courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Curriculum+Planning",
+  "cost": "Varies",
+  "competencies": [
+   "skill_curriculum_sec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_adolescent_psych",
+  "title": "Search Coursera for Adolescent Psychology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Adolescent+Psychology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_adolescent_psych"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_adolescent_psych",
+  "title": "Search edX for Adolescent Psychology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Adolescent+Psychology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_adolescent_psych"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_classroom_mgmt_sec",
+  "title": "Search Coursera for Classroom Management (Secondary) courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Classroom+Management+%28Secondary%29",
+  "cost": "Varies",
+  "competencies": [
+   "skill_classroom_mgmt_sec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_classroom_mgmt_sec",
+  "title": "Search edX for Classroom Management (Secondary) courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Classroom+Management+%28Secondary%29",
+  "cost": "Varies",
+  "competencies": [
+   "skill_classroom_mgmt_sec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_edtech_sec",
+  "title": "Search Coursera for Educational Technology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Educational+Technology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_edtech_sec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_edtech_sec",
+  "title": "Search edX for Educational Technology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Educational+Technology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_edtech_sec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_assessment_eval",
+  "title": "Search Coursera for Assessment and Evaluation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Assessment+and+Evaluation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_assessment_eval"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_assessment_eval",
+  "title": "Search edX for Assessment and Evaluation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Assessment+and+Evaluation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_assessment_eval"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_research_educ",
+  "title": "Search Coursera for Action Research in Education courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Action+Research+in+Education",
+  "cost": "Varies",
+  "competencies": [
+   "skill_research_educ"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_research_educ",
+  "title": "Search edX for Action Research in Education courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Action+Research+in+Education",
+  "cost": "Varies",
+  "competencies": [
+   "skill_research_educ"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_inclusive_educ_sec",
+  "title": "Search Coursera for Inclusive Education (Secondary) courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Inclusive+Education+%28Secondary%29",
+  "cost": "Varies",
+  "competencies": [
+   "skill_inclusive_educ_sec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_inclusive_educ_sec",
+  "title": "Search edX for Inclusive Education (Secondary) courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Inclusive+Education+%28Secondary%29",
+  "cost": "Varies",
+  "competencies": [
+   "skill_inclusive_educ_sec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_patient_assess",
+  "title": "Search Coursera for Patient Health Assessment courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Patient+Health+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_patient_assess"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_patient_assess",
+  "title": "Search edX for Patient Health Assessment courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Patient+Health+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_patient_assess"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_medication_admin",
+  "title": "Search Coursera for Medication Administration courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Medication+Administration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_medication_admin"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_medication_admin",
+  "title": "Search edX for Medication Administration courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Medication+Administration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_medication_admin"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_nursing_care_plan",
+  "title": "Search Coursera for Nursing Care Planning courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Nursing+Care+Planning",
+  "cost": "Varies",
+  "competencies": [
+   "skill_nursing_care_plan"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_nursing_care_plan",
+  "title": "Search edX for Nursing Care Planning courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Nursing+Care+Planning",
+  "cost": "Varies",
+  "competencies": [
+   "skill_nursing_care_plan"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_infection_ctrl",
+  "title": "Search Coursera for Infection Control and Prevention courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Infection+Control+and+Prevention",
+  "cost": "Varies",
+  "competencies": [
+   "skill_infection_ctrl"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_infection_ctrl",
+  "title": "Search edX for Infection Control and Prevention courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Infection+Control+and+Prevention",
+  "cost": "Varies",
+  "competencies": [
+   "skill_infection_ctrl"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_emergency_nursing",
+  "title": "Search Coursera for Emergency and Critical Care courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Emergency+and+Critical+Care",
+  "cost": "Varies",
+  "competencies": [
+   "skill_emergency_nursing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_emergency_nursing",
+  "title": "Search edX for Emergency and Critical Care courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Emergency+and+Critical+Care",
+  "cost": "Varies",
+  "competencies": [
+   "skill_emergency_nursing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_community_nursing",
+  "title": "Search Coursera for Community Health Nursing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Community+Health+Nursing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_community_nursing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_community_nursing",
+  "title": "Search edX for Community Health Nursing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Community+Health+Nursing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_community_nursing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_health_educ",
+  "title": "Search Coursera for Health Education and Promotion courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Health+Education+and+Promotion",
+  "cost": "Varies",
+  "competencies": [
+   "skill_health_educ"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_health_educ",
+  "title": "Search edX for Health Education and Promotion courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Health+Education+and+Promotion",
+  "cost": "Varies",
+  "competencies": [
+   "skill_health_educ"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_nursing_research",
+  "title": "Search Coursera for Nursing Research and EBP courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Nursing+Research+and+EBP",
+  "cost": "Varies",
+  "competencies": [
+   "skill_nursing_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_nursing_research",
+  "title": "Search edX for Nursing Research and EBP courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Nursing+Research+and+EBP",
+  "cost": "Varies",
+  "competencies": [
+   "skill_nursing_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_pharmacology_pharm",
+  "title": "Search Coursera for Pharmacology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Pharmacology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pharmacology_pharm"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_pharmacology_pharm",
+  "title": "Search edX for Pharmacology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Pharmacology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pharmacology_pharm"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_pharma_calculations",
+  "title": "Search Coursera for Pharmaceutical Calculations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Pharmaceutical+Calculations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pharma_calculations"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_pharma_calculations",
+  "title": "Search edX for Pharmaceutical Calculations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Pharmaceutical+Calculations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pharma_calculations"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_dispensing",
+  "title": "Search Coursera for Drug Dispensing and Counseling courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Drug+Dispensing+and+Counseling",
+  "cost": "Varies",
+  "competencies": [
+   "skill_dispensing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_dispensing",
+  "title": "Search edX for Drug Dispensing and Counseling courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Drug+Dispensing+and+Counseling",
+  "cost": "Varies",
+  "competencies": [
+   "skill_dispensing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_clinical_pharmacy",
+  "title": "Search Coursera for Clinical Pharmacy courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Clinical+Pharmacy",
+  "cost": "Varies",
+  "competencies": [
+   "skill_clinical_pharmacy"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_clinical_pharmacy",
+  "title": "Search edX for Clinical Pharmacy courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Clinical+Pharmacy",
+  "cost": "Varies",
+  "competencies": [
+   "skill_clinical_pharmacy"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_pharmacy_law",
+  "title": "Search Coursera for Pharmacy Laws and Ethics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Pharmacy+Laws+and+Ethics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pharmacy_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_pharmacy_law",
+  "title": "Search edX for Pharmacy Laws and Ethics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Pharmacy+Laws+and+Ethics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pharmacy_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_compounding",
+  "title": "Search Coursera for Pharmaceutical Compounding courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Pharmaceutical+Compounding",
+  "cost": "Varies",
+  "competencies": [
+   "skill_compounding"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_compounding",
+  "title": "Search edX for Pharmaceutical Compounding courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Pharmaceutical+Compounding",
+  "cost": "Varies",
+  "competencies": [
+   "skill_compounding"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_pharmacovigilance",
+  "title": "Search Coursera for Pharmacovigilance courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Pharmacovigilance",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pharmacovigilance"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_pharmacovigilance",
+  "title": "Search edX for Pharmacovigilance courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Pharmacovigilance",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pharmacovigilance"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_drug_info",
+  "title": "Search Coursera for Drug Information Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Drug+Information+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_drug_info"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_drug_info",
+  "title": "Search edX for Drug Information Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Drug+Information+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_drug_info"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_clin_lab",
+  "title": "Search Coursera for Clinical Laboratory Science courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Clinical+Laboratory+Science",
+  "cost": "Varies",
+  "competencies": [
+   "skill_clin_lab"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_clin_lab",
+  "title": "Search edX for Clinical Laboratory Science courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Clinical+Laboratory+Science",
+  "cost": "Varies",
+  "competencies": [
+   "skill_clin_lab"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_hematology",
+  "title": "Search Coursera for Hematology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Hematology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hematology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_hematology",
+  "title": "Search edX for Hematology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Hematology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hematology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_microbiology_mt",
+  "title": "Search Coursera for Clinical Microbiology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Clinical+Microbiology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_microbiology_mt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_microbiology_mt",
+  "title": "Search edX for Clinical Microbiology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Clinical+Microbiology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_microbiology_mt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_clin_chemistry",
+  "title": "Search Coursera for Clinical Chemistry courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Clinical+Chemistry",
+  "cost": "Varies",
+  "competencies": [
+   "skill_clin_chemistry"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_clin_chemistry",
+  "title": "Search edX for Clinical Chemistry courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Clinical+Chemistry",
+  "cost": "Varies",
+  "competencies": [
+   "skill_clin_chemistry"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_blood_banking",
+  "title": "Search Coursera for Blood Banking and Transfusion courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Blood+Banking+and+Transfusion",
+  "cost": "Varies",
+  "competencies": [
+   "skill_blood_banking"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_blood_banking",
+  "title": "Search edX for Blood Banking and Transfusion courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Blood+Banking+and+Transfusion",
+  "cost": "Varies",
+  "competencies": [
+   "skill_blood_banking"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_histopathology",
+  "title": "Search Coursera for Histopathology and Cytology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Histopathology+and+Cytology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_histopathology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_histopathology",
+  "title": "Search edX for Histopathology and Cytology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Histopathology+and+Cytology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_histopathology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_lab_quality",
+  "title": "Search Coursera for Laboratory Quality Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Laboratory+Quality+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_lab_quality"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_lab_quality",
+  "title": "Search edX for Laboratory Quality Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Laboratory+Quality+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_lab_quality"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_lab_safety",
+  "title": "Search Coursera for Medical Laboratory Safety courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Medical+Laboratory+Safety",
+  "cost": "Varies",
+  "competencies": [
+   "skill_lab_safety"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_lab_safety",
+  "title": "Search edX for Medical Laboratory Safety courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Medical+Laboratory+Safety",
+  "cost": "Varies",
+  "competencies": [
+   "skill_lab_safety"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_physical_assessment_pt",
+  "title": "Search Coursera for Physical Assessment courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Physical+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_physical_assessment_pt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_physical_assessment_pt",
+  "title": "Search edX for Physical Assessment courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Physical+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_physical_assessment_pt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_therapeutic_exercise",
+  "title": "Search Coursera for Therapeutic Exercise courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Therapeutic+Exercise",
+  "cost": "Varies",
+  "competencies": [
+   "skill_therapeutic_exercise"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_therapeutic_exercise",
+  "title": "Search edX for Therapeutic Exercise courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Therapeutic+Exercise",
+  "cost": "Varies",
+  "competencies": [
+   "skill_therapeutic_exercise"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_neurological_rehab",
+  "title": "Search Coursera for Neurological Rehabilitation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Neurological+Rehabilitation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_neurological_rehab"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_neurological_rehab",
+  "title": "Search edX for Neurological Rehabilitation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Neurological+Rehabilitation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_neurological_rehab"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_orthopedic_rehab",
+  "title": "Search Coursera for Orthopedic Rehabilitation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Orthopedic+Rehabilitation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_orthopedic_rehab"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_orthopedic_rehab",
+  "title": "Search edX for Orthopedic Rehabilitation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Orthopedic+Rehabilitation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_orthopedic_rehab"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_electrotherapy",
+  "title": "Search Coursera for Electrotherapy and Physical Agents courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Electrotherapy+and+Physical+Agents",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electrotherapy"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_electrotherapy",
+  "title": "Search edX for Electrotherapy and Physical Agents courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Electrotherapy+and+Physical+Agents",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electrotherapy"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_pt_documentation",
+  "title": "Search Coursera for PT Documentation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=PT+Documentation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pt_documentation"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_pt_documentation",
+  "title": "Search edX for PT Documentation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=PT+Documentation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pt_documentation"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_sports_pt",
+  "title": "Search Coursera for Sports Physical Therapy courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Sports+Physical+Therapy",
+  "cost": "Varies",
+  "competencies": [
+   "skill_sports_pt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_sports_pt",
+  "title": "Search edX for Sports Physical Therapy courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Sports+Physical+Therapy",
+  "cost": "Varies",
+  "competencies": [
+   "skill_sports_pt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_manual_therapy",
+  "title": "Search Coursera for Manual Therapy courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Manual+Therapy",
+  "cost": "Varies",
+  "competencies": [
+   "skill_manual_therapy"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_manual_therapy",
+  "title": "Search edX for Manual Therapy courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Manual+Therapy",
+  "cost": "Varies",
+  "competencies": [
+   "skill_manual_therapy"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_psych_assessment",
+  "title": "Search Coursera for Psychological Assessment courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Psychological+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_psych_assessment"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_psych_assessment",
+  "title": "Search edX for Psychological Assessment courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Psychological+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_psych_assessment"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_counseling",
+  "title": "Search Coursera for Counseling Skills courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Counseling+Skills",
+  "cost": "Varies",
+  "competencies": [
+   "skill_counseling"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_counseling",
+  "title": "Search edX for Counseling Skills courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Counseling+Skills",
+  "cost": "Varies",
+  "competencies": [
+   "skill_counseling"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_research_psych",
+  "title": "Search Coursera for Research Methods in Psychology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Research+Methods+in+Psychology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_research_psych"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_research_psych",
+  "title": "Search edX for Research Methods in Psychology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Research+Methods+in+Psychology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_research_psych"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_behavioral_analysis",
+  "title": "Search Coursera for Behavioral Analysis courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Behavioral+Analysis",
+  "cost": "Varies",
+  "competencies": [
+   "skill_behavioral_analysis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_behavioral_analysis",
+  "title": "Search edX for Behavioral Analysis courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Behavioral+Analysis",
+  "cost": "Varies",
+  "competencies": [
+   "skill_behavioral_analysis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_psychopathology",
+  "title": "Search Coursera for Psychopathology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Psychopathology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_psychopathology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_psychopathology",
+  "title": "Search edX for Psychopathology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Psychopathology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_psychopathology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_group_dynamics",
+  "title": "Search Coursera for Group Dynamics and Facilitation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Group+Dynamics+and+Facilitation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_group_dynamics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_group_dynamics",
+  "title": "Search edX for Group Dynamics and Facilitation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Group+Dynamics+and+Facilitation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_group_dynamics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_dev_psychology",
+  "title": "Search Coursera for Developmental Psychology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Developmental+Psychology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_dev_psychology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_dev_psychology",
+  "title": "Search edX for Developmental Psychology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Developmental+Psychology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_dev_psychology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_io_psychology",
+  "title": "Search Coursera for Industrial-Organizational Psychology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Industrial-Organizational+Psychology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_io_psychology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_io_psychology",
+  "title": "Search edX for Industrial-Organizational Psychology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Industrial-Organizational+Psychology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_io_psychology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_social_casework",
+  "title": "Search Coursera for Social Casework courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Social+Casework",
+  "cost": "Varies",
+  "competencies": [
+   "skill_social_casework"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_social_casework",
+  "title": "Search edX for Social Casework courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Social+Casework",
+  "cost": "Varies",
+  "competencies": [
+   "skill_social_casework"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_community_organizing",
+  "title": "Search Coursera for Community Organizing and Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Community+Organizing+and+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_community_organizing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_community_organizing",
+  "title": "Search edX for Community Organizing and Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Community+Organizing+and+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_community_organizing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_group_work",
+  "title": "Search Coursera for Social Group Work courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Social+Group+Work",
+  "cost": "Varies",
+  "competencies": [
+   "skill_group_work"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_group_work",
+  "title": "Search edX for Social Group Work courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Social+Group+Work",
+  "cost": "Varies",
+  "competencies": [
+   "skill_group_work"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_social_welfare_policy",
+  "title": "Search Coursera for Social Welfare Policy and Administration courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Social+Welfare+Policy+and+Administration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_social_welfare_policy"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_social_welfare_policy",
+  "title": "Search edX for Social Welfare Policy and Administration courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Social+Welfare+Policy+and+Administration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_social_welfare_policy"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_child_protection",
+  "title": "Search Coursera for Child Protection and Family Services courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Child+Protection+and+Family+Services",
+  "cost": "Varies",
+  "competencies": [
+   "skill_child_protection"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_child_protection",
+  "title": "Search edX for Child Protection and Family Services courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Child+Protection+and+Family+Services",
+  "cost": "Varies",
+  "competencies": [
+   "skill_child_protection"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_counseling_sw",
+  "title": "Search Coursera for Counseling and Case Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Counseling+and+Case+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_counseling_sw"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_counseling_sw",
+  "title": "Search edX for Counseling and Case Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Counseling+and+Case+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_counseling_sw"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_social_research",
+  "title": "Search Coursera for Social Work Research courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Social+Work+Research",
+  "cost": "Varies",
+  "competencies": [
+   "skill_social_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_social_research",
+  "title": "Search edX for Social Work Research courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Social+Work+Research",
+  "cost": "Varies",
+  "competencies": [
+   "skill_social_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_mental_health_sw",
+  "title": "Search Coursera for Mental Health and Substance Abuse courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Mental+Health+and+Substance+Abuse",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mental_health_sw"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_mental_health_sw",
+  "title": "Search edX for Mental Health and Substance Abuse courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Mental+Health+and+Substance+Abuse",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mental_health_sw"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_media_writing",
+  "title": "Search Coursera for Media Writing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Media+Writing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_media_writing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_media_writing",
+  "title": "Search edX for Media Writing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Media+Writing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_media_writing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_broadcast_journalism",
+  "title": "Search Coursera for Broadcast Journalism courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Broadcast+Journalism",
+  "cost": "Varies",
+  "competencies": [
+   "skill_broadcast_journalism"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_broadcast_journalism",
+  "title": "Search edX for Broadcast Journalism courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Broadcast+Journalism",
+  "cost": "Varies",
+  "competencies": [
+   "skill_broadcast_journalism"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_public_relations",
+  "title": "Search Coursera for Public Relations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Public+Relations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_public_relations"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_public_relations",
+  "title": "Search edX for Public Relations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Public+Relations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_public_relations"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_advertising",
+  "title": "Search Coursera for Advertising courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Advertising",
+  "cost": "Varies",
+  "competencies": [
+   "skill_advertising"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_advertising",
+  "title": "Search edX for Advertising courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Advertising",
+  "cost": "Varies",
+  "competencies": [
+   "skill_advertising"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_social_media_mgmt",
+  "title": "Search Coursera for Social Media Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Social+Media+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_social_media_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_social_media_mgmt",
+  "title": "Search edX for Social Media Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Social+Media+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_social_media_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_video_production",
+  "title": "Search Coursera for Video and Film Production courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Video+and+Film+Production",
+  "cost": "Varies",
+  "competencies": [
+   "skill_video_production"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_video_production",
+  "title": "Search edX for Video and Film Production courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Video+and+Film+Production",
+  "cost": "Varies",
+  "competencies": [
+   "skill_video_production"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_comm_research",
+  "title": "Search Coursera for Communication Research courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Communication+Research",
+  "cost": "Varies",
+  "competencies": [
+   "skill_comm_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_comm_research",
+  "title": "Search edX for Communication Research courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Communication+Research",
+  "cost": "Varies",
+  "competencies": [
+   "skill_comm_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_digital_media",
+  "title": "Search Coursera for Digital Media and Online Publishing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Digital+Media+and+Online+Publishing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_digital_media"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_digital_media",
+  "title": "Search edX for Digital Media and Online Publishing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Digital+Media+and+Online+Publishing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_digital_media"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_tourism_planning",
+  "title": "Search Coursera for Tourism Planning and Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Tourism+Planning+and+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_tourism_planning"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_tourism_planning",
+  "title": "Search edX for Tourism Planning and Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Tourism+Planning+and+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_tourism_planning"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_tour_operations",
+  "title": "Search Coursera for Tour Operations and Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Tour+Operations+and+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_tour_operations"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_tour_operations",
+  "title": "Search edX for Tour Operations and Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Tour+Operations+and+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_tour_operations"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_cultural_heritage",
+  "title": "Search Coursera for Cultural Heritage Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Cultural+Heritage+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cultural_heritage"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_cultural_heritage",
+  "title": "Search edX for Cultural Heritage Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Cultural+Heritage+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cultural_heritage"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_ecotourism",
+  "title": "Search Coursera for Ecotourism courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Ecotourism",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ecotourism"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_ecotourism",
+  "title": "Search edX for Ecotourism courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Ecotourism",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ecotourism"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_travel_agency",
+  "title": "Search Coursera for Travel Agency Operations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Travel+Agency+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_travel_agency"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_travel_agency",
+  "title": "Search edX for Travel Agency Operations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Travel+Agency+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_travel_agency"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_destination_mktg",
+  "title": "Search Coursera for Destination Marketing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Destination+Marketing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_destination_mktg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_destination_mktg",
+  "title": "Search edX for Destination Marketing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Destination+Marketing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_destination_mktg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_tourism_law",
+  "title": "Search Coursera for Tourism Laws and Regulations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Tourism+Laws+and+Regulations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_tourism_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_tourism_law",
+  "title": "Search edX for Tourism Laws and Regulations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Tourism+Laws+and+Regulations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_tourism_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_hospitality_ops",
+  "title": "Search Coursera for Hospitality Operations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Hospitality+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hospitality_ops"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_hospitality_ops",
+  "title": "Search edX for Hospitality Operations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Hospitality+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hospitality_ops"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_fnb_service",
+  "title": "Search Coursera for Food and Beverage Service courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Food+and+Beverage+Service",
+  "cost": "Varies",
+  "competencies": [
+   "skill_fnb_service"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_fnb_service",
+  "title": "Search edX for Food and Beverage Service courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Food+and+Beverage+Service",
+  "cost": "Varies",
+  "competencies": [
+   "skill_fnb_service"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_rooms_division",
+  "title": "Search Coursera for Rooms Division Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Rooms+Division+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_rooms_division"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_rooms_division",
+  "title": "Search edX for Rooms Division Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Rooms+Division+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_rooms_division"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_events_mgmt",
+  "title": "Search Coursera for Events Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Events+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_events_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_events_mgmt",
+  "title": "Search edX for Events Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Events+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_events_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_front_office",
+  "title": "Search Coursera for Front Office Operations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Front+Office+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_front_office"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_front_office",
+  "title": "Search edX for Front Office Operations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Front+Office+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_front_office"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_kitchen_ops",
+  "title": "Search Coursera for Kitchen Operations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Kitchen+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_kitchen_ops"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_kitchen_ops",
+  "title": "Search edX for Kitchen Operations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Kitchen+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_kitchen_ops"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_customer_service",
+  "title": "Search Coursera for Customer Service Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Customer+Service+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_customer_service"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_customer_service",
+  "title": "Search edX for Customer Service Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Customer+Service+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_customer_service"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_revenue_mgmt",
+  "title": "Search Coursera for Revenue Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Revenue+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_revenue_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_revenue_mgmt",
+  "title": "Search edX for Revenue Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Revenue+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_revenue_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_hospitality_mktg",
+  "title": "Search Coursera for Hospitality Marketing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Hospitality+Marketing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hospitality_mktg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_hospitality_mktg",
+  "title": "Search edX for Hospitality Marketing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Hospitality+Marketing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hospitality_mktg"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_structural_analysis",
+  "title": "Search Coursera for Structural Analysis and Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Structural+Analysis+and+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_structural_analysis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_structural_analysis",
+  "title": "Search edX for Structural Analysis and Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Structural+Analysis+and+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_structural_analysis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_construction_mgmt",
+  "title": "Search Coursera for Construction Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Construction+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_construction_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_construction_mgmt",
+  "title": "Search edX for Construction Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Construction+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_construction_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_hydraulics",
+  "title": "Search Coursera for Hydraulics and Hydrology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Hydraulics+and+Hydrology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hydraulics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_hydraulics",
+  "title": "Search edX for Hydraulics and Hydrology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Hydraulics+and+Hydrology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_hydraulics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_surveying",
+  "title": "Search Coursera for Surveying and Geomatics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Surveying+and+Geomatics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_surveying"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_surveying",
+  "title": "Search edX for Surveying and Geomatics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Surveying+and+Geomatics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_surveying"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_geotechnical",
+  "title": "Search Coursera for Geotechnical Engineering courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Geotechnical+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_geotechnical"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_geotechnical",
+  "title": "Search edX for Geotechnical Engineering courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Geotechnical+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_geotechnical"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_transportation_eng",
+  "title": "Search Coursera for Transportation Engineering courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Transportation+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_transportation_eng"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_transportation_eng",
+  "title": "Search edX for Transportation Engineering courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Transportation+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_transportation_eng"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_project_planning",
+  "title": "Search Coursera for Project Planning and Control courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Project+Planning+and+Control",
+  "cost": "Varies",
+  "competencies": [
+   "skill_project_planning"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_project_planning",
+  "title": "Search edX for Project Planning and Control courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Project+Planning+and+Control",
+  "cost": "Varies",
+  "competencies": [
+   "skill_project_planning"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_construction_materials",
+  "title": "Search Coursera for Construction Materials and Testing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Construction+Materials+and+Testing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_construction_materials"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_construction_materials",
+  "title": "Search edX for Construction Materials and Testing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Construction+Materials+and+Testing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_construction_materials"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_circuit_analysis",
+  "title": "Search Coursera for Circuit Analysis courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Circuit+Analysis",
+  "cost": "Varies",
+  "competencies": [
+   "skill_circuit_analysis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_circuit_analysis",
+  "title": "Search edX for Circuit Analysis courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Circuit+Analysis",
+  "cost": "Varies",
+  "competencies": [
+   "skill_circuit_analysis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_power_systems",
+  "title": "Search Coursera for Power Systems Engineering courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Power+Systems+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_power_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_power_systems",
+  "title": "Search edX for Power Systems Engineering courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Power+Systems+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_power_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_electrical_machines",
+  "title": "Search Coursera for Electrical Machines courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Electrical+Machines",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electrical_machines"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_electrical_machines",
+  "title": "Search edX for Electrical Machines courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Electrical+Machines",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electrical_machines"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_control_systems",
+  "title": "Search Coursera for Control Systems courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Control+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_control_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_control_systems",
+  "title": "Search edX for Control Systems courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Control+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_control_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_power_electronics",
+  "title": "Search Coursera for Power Electronics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Power+Electronics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_power_electronics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_power_electronics",
+  "title": "Search edX for Power Electronics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Power+Electronics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_power_electronics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_electrical_design",
+  "title": "Search Coursera for Electrical System Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Electrical+System+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electrical_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_electrical_design",
+  "title": "Search edX for Electrical System Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Electrical+System+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electrical_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_automation_elec",
+  "title": "Search Coursera for Industrial Automation and PLCs courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Industrial+Automation+and+PLCs",
+  "cost": "Varies",
+  "competencies": [
+   "skill_automation_elec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_automation_elec",
+  "title": "Search edX for Industrial Automation and PLCs courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Industrial+Automation+and+PLCs",
+  "cost": "Varies",
+  "competencies": [
+   "skill_automation_elec"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_electrical_safety",
+  "title": "Search Coursera for Electrical Safety courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Electrical+Safety",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electrical_safety"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_electrical_safety",
+  "title": "Search edX for Electrical Safety courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Electrical+Safety",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electrical_safety"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_thermodynamics",
+  "title": "Search Coursera for Thermodynamics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Thermodynamics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_thermodynamics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_thermodynamics",
+  "title": "Search edX for Thermodynamics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Thermodynamics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_thermodynamics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_fluid_mechanics",
+  "title": "Search Coursera for Fluid Mechanics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Fluid+Mechanics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_fluid_mechanics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_fluid_mechanics",
+  "title": "Search edX for Fluid Mechanics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Fluid+Mechanics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_fluid_mechanics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_machine_design",
+  "title": "Search Coursera for Machine Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Machine+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_machine_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_machine_design",
+  "title": "Search edX for Machine Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Machine+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_machine_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_manufacturing",
+  "title": "Search Coursera for Manufacturing Processes courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Manufacturing+Processes",
+  "cost": "Varies",
+  "competencies": [
+   "skill_manufacturing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_manufacturing",
+  "title": "Search edX for Manufacturing Processes courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Manufacturing+Processes",
+  "cost": "Varies",
+  "competencies": [
+   "skill_manufacturing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_materials_science",
+  "title": "Search Coursera for Engineering Materials courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Engineering+Materials",
+  "cost": "Varies",
+  "competencies": [
+   "skill_materials_science"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_materials_science",
+  "title": "Search edX for Engineering Materials courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Engineering+Materials",
+  "cost": "Varies",
+  "competencies": [
+   "skill_materials_science"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_mechatronics",
+  "title": "Search Coursera for Mechatronics and Robotics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Mechatronics+and+Robotics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mechatronics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_mechatronics",
+  "title": "Search edX for Mechatronics and Robotics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Mechatronics+and+Robotics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mechatronics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_cad_cam",
+  "title": "Search Coursera for CAD/CAM Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=CAD%2FCAM+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cad_cam"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_cad_cam",
+  "title": "Search edX for CAD/CAM Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=CAD%2FCAM+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cad_cam"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_engineering_mgmt",
+  "title": "Search Coursera for Engineering Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Engineering+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_engineering_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_engineering_mgmt",
+  "title": "Search edX for Engineering Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Engineering+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_engineering_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_digital_electronics",
+  "title": "Search Coursera for Digital Electronics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Digital+Electronics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_digital_electronics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_digital_electronics",
+  "title": "Search edX for Digital Electronics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Digital+Electronics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_digital_electronics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_analog_circuits",
+  "title": "Search Coursera for Analog Circuits courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Analog+Circuits",
+  "cost": "Varies",
+  "competencies": [
+   "skill_analog_circuits"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_analog_circuits",
+  "title": "Search edX for Analog Circuits courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Analog+Circuits",
+  "cost": "Varies",
+  "competencies": [
+   "skill_analog_circuits"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_signal_processing",
+  "title": "Search Coursera for Digital Signal Processing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Digital+Signal+Processing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_signal_processing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_signal_processing",
+  "title": "Search edX for Digital Signal Processing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Digital+Signal+Processing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_signal_processing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_telecommunications",
+  "title": "Search Coursera for Telecommunications courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Telecommunications",
+  "cost": "Varies",
+  "competencies": [
+   "skill_telecommunications"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_telecommunications",
+  "title": "Search edX for Telecommunications courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Telecommunications",
+  "cost": "Varies",
+  "competencies": [
+   "skill_telecommunications"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_embedded_systems",
+  "title": "Search Coursera for Embedded Systems courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Embedded+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_embedded_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_embedded_systems",
+  "title": "Search edX for Embedded Systems courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Embedded+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_embedded_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_microelectronics",
+  "title": "Search Coursera for Microelectronics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Microelectronics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_microelectronics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_microelectronics",
+  "title": "Search edX for Microelectronics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Microelectronics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_microelectronics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_pcb_design",
+  "title": "Search Coursera for PCB Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=PCB+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pcb_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_pcb_design",
+  "title": "Search edX for PCB Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=PCB+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pcb_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_electronics_manuf",
+  "title": "Search Coursera for Electronics Manufacturing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Electronics+Manufacturing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electronics_manuf"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_electronics_manuf",
+  "title": "Search edX for Electronics Manufacturing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Electronics+Manufacturing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_electronics_manuf"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_operations_research",
+  "title": "Search Coursera for Operations Research courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Operations+Research",
+  "cost": "Varies",
+  "competencies": [
+   "skill_operations_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_operations_research",
+  "title": "Search edX for Operations Research courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Operations+Research",
+  "cost": "Varies",
+  "competencies": [
+   "skill_operations_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_work_study",
+  "title": "Search Coursera for Work Study and Methods Engineering courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Work+Study+and+Methods+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_work_study"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_work_study",
+  "title": "Search edX for Work Study and Methods Engineering courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Work+Study+and+Methods+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_work_study"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_quality_mgmt",
+  "title": "Search Coursera for Quality Management Systems courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Quality+Management+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_quality_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_quality_mgmt",
+  "title": "Search edX for Quality Management Systems courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Quality+Management+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_quality_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_production_planning",
+  "title": "Search Coursera for Production Planning and Control courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Production+Planning+and+Control",
+  "cost": "Varies",
+  "competencies": [
+   "skill_production_planning"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_production_planning",
+  "title": "Search edX for Production Planning and Control courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Production+Planning+and+Control",
+  "cost": "Varies",
+  "competencies": [
+   "skill_production_planning"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_ergonomics",
+  "title": "Search Coursera for Ergonomics and Human Factors courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Ergonomics+and+Human+Factors",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ergonomics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_ergonomics",
+  "title": "Search edX for Ergonomics and Human Factors courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Ergonomics+and+Human+Factors",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ergonomics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_supply_chain",
+  "title": "Search Coursera for Supply Chain Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Supply+Chain+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_supply_chain"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_supply_chain",
+  "title": "Search edX for Supply Chain Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Supply+Chain+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_supply_chain"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_simulation",
+  "title": "Search Coursera for Simulation Modeling courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Simulation+Modeling",
+  "cost": "Varies",
+  "competencies": [
+   "skill_simulation"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_simulation",
+  "title": "Search edX for Simulation Modeling courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Simulation+Modeling",
+  "cost": "Varies",
+  "competencies": [
+   "skill_simulation"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_lean_manufacturing",
+  "title": "Search Coursera for Lean Manufacturing and Six Sigma courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Lean+Manufacturing+and+Six+Sigma",
+  "cost": "Varies",
+  "competencies": [
+   "skill_lean_manufacturing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_lean_manufacturing",
+  "title": "Search edX for Lean Manufacturing and Six Sigma courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Lean+Manufacturing+and+Six+Sigma",
+  "cost": "Varies",
+  "competencies": [
+   "skill_lean_manufacturing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_chem_process",
+  "title": "Search Coursera for Chemical Process Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Chemical+Process+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_chem_process"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_chem_process",
+  "title": "Search edX for Chemical Process Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Chemical+Process+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_chem_process"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_thermodynamics_chem",
+  "title": "Search Coursera for Chemical Engineering Thermodynamics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Chemical+Engineering+Thermodynamics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_thermodynamics_chem"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_thermodynamics_chem",
+  "title": "Search edX for Chemical Engineering Thermodynamics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Chemical+Engineering+Thermodynamics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_thermodynamics_chem"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_mass_transfer",
+  "title": "Search Coursera for Mass and Heat Transfer courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Mass+and+Heat+Transfer",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mass_transfer"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_mass_transfer",
+  "title": "Search edX for Mass and Heat Transfer courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Mass+and+Heat+Transfer",
+  "cost": "Varies",
+  "competencies": [
+   "skill_mass_transfer"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_reaction_eng",
+  "title": "Search Coursera for Reaction Engineering courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Reaction+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_reaction_eng"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_reaction_eng",
+  "title": "Search edX for Reaction Engineering courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Reaction+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_reaction_eng"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_process_control",
+  "title": "Search Coursera for Process Control and Instrumentation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Process+Control+and+Instrumentation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_process_control"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_process_control",
+  "title": "Search edX for Process Control and Instrumentation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Process+Control+and+Instrumentation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_process_control"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_plant_design",
+  "title": "Search Coursera for Plant Design and Economics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Plant+Design+and+Economics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_plant_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_plant_design",
+  "title": "Search edX for Plant Design and Economics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Plant+Design+and+Economics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_plant_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_chem_safety",
+  "title": "Search Coursera for Chemical Safety and Hazard Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Chemical+Safety+and+Hazard+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_chem_safety"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_chem_safety",
+  "title": "Search edX for Chemical Safety and Hazard Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Chemical+Safety+and+Hazard+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_chem_safety"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_env_chem_eng",
+  "title": "Search Coursera for Environmental Chemical Engineering courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Environmental+Chemical+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_env_chem_eng"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_env_chem_eng",
+  "title": "Search edX for Environmental Chemical Engineering courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Environmental+Chemical+Engineering",
+  "cost": "Varies",
+  "competencies": [
+   "skill_env_chem_eng"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_arch_design",
+  "title": "Search Coursera for Architectural Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Architectural+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_arch_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_arch_design",
+  "title": "Search edX for Architectural Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Architectural+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_arch_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_construction_docs",
+  "title": "Search Coursera for Construction Documents courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Construction+Documents",
+  "cost": "Varies",
+  "competencies": [
+   "skill_construction_docs"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_construction_docs",
+  "title": "Search edX for Construction Documents courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Construction+Documents",
+  "cost": "Varies",
+  "competencies": [
+   "skill_construction_docs"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_building_systems",
+  "title": "Search Coursera for Building Systems courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Building+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_building_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_building_systems",
+  "title": "Search edX for Building Systems courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Building+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_building_systems"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_urban_planning",
+  "title": "Search Coursera for Urban and Environmental Planning courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Urban+and+Environmental+Planning",
+  "cost": "Varies",
+  "competencies": [
+   "skill_urban_planning"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_urban_planning",
+  "title": "Search edX for Urban and Environmental Planning courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Urban+and+Environmental+Planning",
+  "cost": "Varies",
+  "competencies": [
+   "skill_urban_planning"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_sustainable_design",
+  "title": "Search Coursera for Sustainable Design courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Sustainable+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_sustainable_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_sustainable_design",
+  "title": "Search edX for Sustainable Design courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Sustainable+Design",
+  "cost": "Varies",
+  "competencies": [
+   "skill_sustainable_design"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_digital_modeling",
+  "title": "Search Coursera for Digital Modeling and BIM courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Digital+Modeling+and+BIM",
+  "cost": "Varies",
+  "competencies": [
+   "skill_digital_modeling"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_digital_modeling",
+  "title": "Search edX for Digital Modeling and BIM courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Digital+Modeling+and+BIM",
+  "cost": "Varies",
+  "competencies": [
+   "skill_digital_modeling"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_project_mgmt_arch",
+  "title": "Search Coursera for Project Management (Architecture) courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Project+Management+%28Architecture%29",
+  "cost": "Varies",
+  "competencies": [
+   "skill_project_mgmt_arch"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_project_mgmt_arch",
+  "title": "Search edX for Project Management (Architecture) courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Project+Management+%28Architecture%29",
+  "cost": "Varies",
+  "competencies": [
+   "skill_project_mgmt_arch"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_arch_history",
+  "title": "Search Coursera for Architectural History and Theory courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Architectural+History+and+Theory",
+  "cost": "Varies",
+  "competencies": [
+   "skill_arch_history"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_arch_history",
+  "title": "Search edX for Architectural History and Theory courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Architectural+History+and+Theory",
+  "cost": "Varies",
+  "competencies": [
+   "skill_arch_history"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_criminal_law",
+  "title": "Search Coursera for Criminal Law and Jurisprudence courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Criminal+Law+and+Jurisprudence",
+  "cost": "Varies",
+  "competencies": [
+   "skill_criminal_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_criminal_law",
+  "title": "Search edX for Criminal Law and Jurisprudence courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Criminal+Law+and+Jurisprudence",
+  "cost": "Varies",
+  "competencies": [
+   "skill_criminal_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_csi",
+  "title": "Search Coursera for Crime Scene Investigation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Crime+Scene+Investigation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_csi"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_csi",
+  "title": "Search edX for Crime Scene Investigation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Crime+Scene+Investigation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_csi"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_law_enforcement_admin",
+  "title": "Search Coursera for Law Enforcement Administration courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Law+Enforcement+Administration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_law_enforcement_admin"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_law_enforcement_admin",
+  "title": "Search edX for Law Enforcement Administration courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Law+Enforcement+Administration",
+  "cost": "Varies",
+  "competencies": [
+   "skill_law_enforcement_admin"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_forensic_science",
+  "title": "Search Coursera for Forensic Science courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Forensic+Science",
+  "cost": "Varies",
+  "competencies": [
+   "skill_forensic_science"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_forensic_science",
+  "title": "Search edX for Forensic Science courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Forensic+Science",
+  "cost": "Varies",
+  "competencies": [
+   "skill_forensic_science"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_criminal_behavior",
+  "title": "Search Coursera for Criminal Behavior and Penology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Criminal+Behavior+and+Penology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_criminal_behavior"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_criminal_behavior",
+  "title": "Search edX for Criminal Behavior and Penology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Criminal+Behavior+and+Penology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_criminal_behavior"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_police_admin",
+  "title": "Search Coursera for Police Administration and Operations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Police+Administration+and+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_police_admin"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_police_admin",
+  "title": "Search edX for Police Administration and Operations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Police+Administration+and+Operations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_police_admin"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_juvenile_delinquency",
+  "title": "Search Coursera for Juvenile Delinquency and Restorative Justice courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Juvenile+Delinquency+and+Restorative+Justice",
+  "cost": "Varies",
+  "competencies": [
+   "skill_juvenile_delinquency"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_juvenile_delinquency",
+  "title": "Search edX for Juvenile Delinquency and Restorative Justice courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Juvenile+Delinquency+and+Restorative+Justice",
+  "cost": "Varies",
+  "competencies": [
+   "skill_juvenile_delinquency"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_police_photography",
+  "title": "Search Coursera for Police Photography and Documentation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Police+Photography+and+Documentation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_police_photography"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_police_photography",
+  "title": "Search edX for Police Photography and Documentation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Police+Photography+and+Documentation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_police_photography"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_ph_legal_system",
+  "title": "Search Coursera for Philippine Legal System courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Philippine+Legal+System",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ph_legal_system"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_ph_legal_system",
+  "title": "Search edX for Philippine Legal System courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Philippine+Legal+System",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ph_legal_system"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_contracts",
+  "title": "Search Coursera for Obligations and Contracts courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Obligations+and+Contracts",
+  "cost": "Varies",
+  "competencies": [
+   "skill_contracts"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_contracts",
+  "title": "Search edX for Obligations and Contracts courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Obligations+and+Contracts",
+  "cost": "Varies",
+  "competencies": [
+   "skill_contracts"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_legal_research",
+  "title": "Search Coursera for Legal Research and Writing courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Legal+Research+and+Writing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_legal_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_legal_research",
+  "title": "Search edX for Legal Research and Writing courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Legal+Research+and+Writing",
+  "cost": "Varies",
+  "competencies": [
+   "skill_legal_research"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_corporate_law",
+  "title": "Search Coursera for Corporate Law courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Corporate+Law",
+  "cost": "Varies",
+  "competencies": [
+   "skill_corporate_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_corporate_law",
+  "title": "Search edX for Corporate Law courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Corporate+Law",
+  "cost": "Varies",
+  "competencies": [
+   "skill_corporate_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_constitutional_law",
+  "title": "Search Coursera for Constitutional Law courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Constitutional+Law",
+  "cost": "Varies",
+  "competencies": [
+   "skill_constitutional_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_constitutional_law",
+  "title": "Search edX for Constitutional Law courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Constitutional+Law",
+  "cost": "Varies",
+  "competencies": [
+   "skill_constitutional_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_labor_law",
+  "title": "Search Coursera for Labor Law and Industrial Relations courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Labor+Law+and+Industrial+Relations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_labor_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_labor_law",
+  "title": "Search edX for Labor Law and Industrial Relations courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Labor+Law+and+Industrial+Relations",
+  "cost": "Varies",
+  "competencies": [
+   "skill_labor_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_criminal_procedure",
+  "title": "Search Coursera for Criminal Procedure courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Criminal+Procedure",
+  "cost": "Varies",
+  "competencies": [
+   "skill_criminal_procedure"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_criminal_procedure",
+  "title": "Search edX for Criminal Procedure courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Criminal+Procedure",
+  "cost": "Varies",
+  "competencies": [
+   "skill_criminal_procedure"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_legal_ethics",
+  "title": "Search Coursera for Legal Ethics and Professional Responsibility courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Legal+Ethics+and+Professional+Responsibility",
+  "cost": "Varies",
+  "competencies": [
+   "skill_legal_ethics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_legal_ethics",
+  "title": "Search edX for Legal Ethics and Professional Responsibility courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Legal+Ethics+and+Professional+Responsibility",
+  "cost": "Varies",
+  "competencies": [
+   "skill_legal_ethics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_crop_production",
+  "title": "Search Coursera for Crop Production courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Crop+Production",
+  "cost": "Varies",
+  "competencies": [
+   "skill_crop_production"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_crop_production",
+  "title": "Search edX for Crop Production courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Crop+Production",
+  "cost": "Varies",
+  "competencies": [
+   "skill_crop_production"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_soil_science",
+  "title": "Search Coursera for Soil Science and Fertility courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Soil+Science+and+Fertility",
+  "cost": "Varies",
+  "competencies": [
+   "skill_soil_science"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_soil_science",
+  "title": "Search edX for Soil Science and Fertility courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Soil+Science+and+Fertility",
+  "cost": "Varies",
+  "competencies": [
+   "skill_soil_science"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_animal_science",
+  "title": "Search Coursera for Animal Science and Production courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Animal+Science+and+Production",
+  "cost": "Varies",
+  "competencies": [
+   "skill_animal_science"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_animal_science",
+  "title": "Search edX for Animal Science and Production courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Animal+Science+and+Production",
+  "cost": "Varies",
+  "competencies": [
+   "skill_animal_science"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_agri_economics",
+  "title": "Search Coursera for Agricultural Economics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Agricultural+Economics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_agri_economics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_agri_economics",
+  "title": "Search edX for Agricultural Economics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Agricultural+Economics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_agri_economics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_farm_management",
+  "title": "Search Coursera for Farm Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Farm+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_farm_management"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_farm_management",
+  "title": "Search edX for Farm Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Farm+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_farm_management"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_plant_pathology",
+  "title": "Search Coursera for Plant Pathology and Entomology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Plant+Pathology+and+Entomology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_plant_pathology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_plant_pathology",
+  "title": "Search edX for Plant Pathology and Entomology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Plant+Pathology+and+Entomology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_plant_pathology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_agri_technology",
+  "title": "Search Coursera for Agricultural Technology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Agricultural+Technology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_agri_technology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_agri_technology",
+  "title": "Search edX for Agricultural Technology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Agricultural+Technology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_agri_technology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_food_production",
+  "title": "Search Coursera for Food Production Systems courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Food+Production+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_production"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_food_production",
+  "title": "Search edX for Food Production Systems courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Food+Production+Systems",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_production"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_env_monitoring",
+  "title": "Search Coursera for Environmental Monitoring courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Environmental+Monitoring",
+  "cost": "Varies",
+  "competencies": [
+   "skill_env_monitoring"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_env_monitoring",
+  "title": "Search edX for Environmental Monitoring courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Environmental+Monitoring",
+  "cost": "Varies",
+  "competencies": [
+   "skill_env_monitoring"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_ecology",
+  "title": "Search Coursera for Ecology and Biodiversity courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Ecology+and+Biodiversity",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ecology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_ecology",
+  "title": "Search edX for Ecology and Biodiversity courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Ecology+and+Biodiversity",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ecology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_eia",
+  "title": "Search Coursera for Environmental Impact Assessment courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Environmental+Impact+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_eia"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_eia",
+  "title": "Search edX for Environmental Impact Assessment courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Environmental+Impact+Assessment",
+  "cost": "Varies",
+  "competencies": [
+   "skill_eia"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_pollution_control",
+  "title": "Search Coursera for Pollution Control and Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Pollution+Control+and+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pollution_control"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_pollution_control",
+  "title": "Search edX for Pollution Control and Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Pollution+Control+and+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_pollution_control"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_gis",
+  "title": "Search Coursera for Geographic Information Systems (GIS) courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Geographic+Information+Systems+%28GIS%29",
+  "cost": "Varies",
+  "competencies": [
+   "skill_gis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_gis",
+  "title": "Search edX for Geographic Information Systems (GIS) courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Geographic+Information+Systems+%28GIS%29",
+  "cost": "Varies",
+  "competencies": [
+   "skill_gis"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_climate_adaptation",
+  "title": "Search Coursera for Climate Change and Disaster Risk courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Climate+Change+and+Disaster+Risk",
+  "cost": "Varies",
+  "competencies": [
+   "skill_climate_adaptation"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_climate_adaptation",
+  "title": "Search edX for Climate Change and Disaster Risk courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Climate+Change+and+Disaster+Risk",
+  "cost": "Varies",
+  "competencies": [
+   "skill_climate_adaptation"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_waste_mgmt",
+  "title": "Search Coursera for Solid Waste Management courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Solid+Waste+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_waste_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_waste_mgmt",
+  "title": "Search edX for Solid Waste Management courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Solid+Waste+Management",
+  "cost": "Varies",
+  "competencies": [
+   "skill_waste_mgmt"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_env_law",
+  "title": "Search Coursera for Environmental Law and Policy courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Environmental+Law+and+Policy",
+  "cost": "Varies",
+  "competencies": [
+   "skill_env_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_env_law",
+  "title": "Search edX for Environmental Law and Policy courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Environmental+Law+and+Policy",
+  "cost": "Varies",
+  "competencies": [
+   "skill_env_law"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_food_processing",
+  "title": "Search Coursera for Food Processing and Preservation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Food+Processing+and+Preservation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_processing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_food_processing",
+  "title": "Search edX for Food Processing and Preservation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Food+Processing+and+Preservation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_processing"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_food_safety",
+  "title": "Search Coursera for Food Safety and Quality Assurance courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Food+Safety+and+Quality+Assurance",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_safety"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_food_safety",
+  "title": "Search edX for Food Safety and Quality Assurance courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Food+Safety+and+Quality+Assurance",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_safety"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_food_chemistry",
+  "title": "Search Coursera for Food Chemistry courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Food+Chemistry",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_chemistry"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_food_chemistry",
+  "title": "Search edX for Food Chemistry courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Food+Chemistry",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_chemistry"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_sensory_eval",
+  "title": "Search Coursera for Sensory Evaluation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Sensory+Evaluation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_sensory_eval"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_sensory_eval",
+  "title": "Search edX for Sensory Evaluation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Sensory+Evaluation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_sensory_eval"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_product_dev_food",
+  "title": "Search Coursera for Food Product Development courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Food+Product+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_product_dev_food"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_product_dev_food",
+  "title": "Search edX for Food Product Development courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Food+Product+Development",
+  "cost": "Varies",
+  "competencies": [
+   "skill_product_dev_food"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_food_microbiology",
+  "title": "Search Coursera for Food Microbiology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Food+Microbiology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_microbiology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_food_microbiology",
+  "title": "Search edX for Food Microbiology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Food+Microbiology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_food_microbiology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_packaging",
+  "title": "Search Coursera for Packaging Technology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Packaging+Technology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_packaging"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_packaging",
+  "title": "Search edX for Packaging Technology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Packaging+Technology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_packaging"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_nutrition_labeling",
+  "title": "Search Coursera for Nutrition and Labeling Compliance courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Nutrition+and+Labeling+Compliance",
+  "cost": "Varies",
+  "competencies": [
+   "skill_nutrition_labeling"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_nutrition_labeling",
+  "title": "Search edX for Nutrition and Labeling Compliance courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Nutrition+and+Labeling+Compliance",
+  "cost": "Varies",
+  "competencies": [
+   "skill_nutrition_labeling"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_molecular_bio",
+  "title": "Search Coursera for Molecular Biology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Molecular+Biology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_molecular_bio"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_molecular_bio",
+  "title": "Search edX for Molecular Biology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Molecular+Biology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_molecular_bio"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_ecology_bio",
+  "title": "Search Coursera for Ecology and Field Biology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Ecology+and+Field+Biology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ecology_bio"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_ecology_bio",
+  "title": "Search edX for Ecology and Field Biology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Ecology+and+Field+Biology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_ecology_bio"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_genetics",
+  "title": "Search Coursera for Genetics and Genomics courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Genetics+and+Genomics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_genetics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_genetics",
+  "title": "Search edX for Genetics and Genomics courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Genetics+and+Genomics",
+  "cost": "Varies",
+  "competencies": [
+   "skill_genetics"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_biochemistry",
+  "title": "Search Coursera for Biochemistry courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Biochemistry",
+  "cost": "Varies",
+  "competencies": [
+   "skill_biochemistry"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_biochemistry",
+  "title": "Search edX for Biochemistry courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Biochemistry",
+  "cost": "Varies",
+  "competencies": [
+   "skill_biochemistry"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_microbiology_bio",
+  "title": "Search Coursera for Microbiology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Microbiology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_microbiology_bio"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_microbiology_bio",
+  "title": "Search edX for Microbiology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Microbiology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_microbiology_bio"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_cell_biology",
+  "title": "Search Coursera for Cell Biology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Cell+Biology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cell_biology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_cell_biology",
+  "title": "Search edX for Cell Biology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Cell+Biology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_cell_biology"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_research_bio",
+  "title": "Search Coursera for Research Methodology in Biology courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Research+Methodology+in+Biology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_research_bio"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_research_bio",
+  "title": "Search edX for Research Methodology in Biology courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Research+Methodology+in+Biology",
+  "cost": "Varies",
+  "competencies": [
+   "skill_research_bio"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-coursera-skill_biodiversity",
+  "title": "Search Coursera for Biodiversity and Conservation courses",
+  "provider": "Coursera",
+  "url": "https://www.coursera.org/search?query=Biodiversity+and+Conservation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_biodiversity"
+  ],
+  "curated": false
+ },
+ {
+  "id": "s-edx-skill_biodiversity",
+  "title": "Search edX for Biodiversity and Conservation courses",
+  "provider": "edX",
+  "url": "https://www.edx.org/search?q=Biodiversity+and+Conservation",
+  "cost": "Varies",
+  "competencies": [
+   "skill_biodiversity"
+  ],
+  "curated": false
+ }
+]

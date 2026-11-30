@@ -1,0 +1,212 @@
+[
+ {
+  "id": "bs-accountancy",
+  "name": "BS Accountancy",
+  "discipline_group": "Business",
+  "cmo_reference": "CMO No. 3 s. 2007",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-business-administration",
+  "name": "BS Business Administration",
+  "discipline_group": "Business",
+  "cmo_reference": "CMO No. 17 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-marketing-management",
+  "name": "BS Marketing Management",
+  "discipline_group": "Business",
+  "cmo_reference": "CMO No. 17 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-information-technology",
+  "name": "BS Information Technology",
+  "discipline_group": "ICT",
+  "cmo_reference": "CMO No. 25 s. 2015",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-computer-science",
+  "name": "BS Computer Science",
+  "discipline_group": "ICT",
+  "cmo_reference": "CMO No. 25 s. 2015",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-computer-engineering",
+  "name": "BS Computer Engineering",
+  "discipline_group": "Engineering and architecture",
+  "cmo_reference": "CMO No. 25 s. 2015",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bachelor-of-elementary-education",
+  "name": "Bachelor of Elementary Education",
+  "discipline_group": "Education",
+  "cmo_reference": "CMO No. 74 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bachelor-of-secondary-education",
+  "name": "Bachelor of Secondary Education",
+  "discipline_group": "Education",
+  "cmo_reference": "CMO No. 75 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-nursing",
+  "name": "BS Nursing",
+  "discipline_group": "Health",
+  "cmo_reference": "CMO No. 14 s. 2009",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-pharmacy",
+  "name": "BS Pharmacy",
+  "discipline_group": "Health",
+  "cmo_reference": "CMO No. 57 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-medical-technology",
+  "name": "BS Medical Technology",
+  "discipline_group": "Health",
+  "cmo_reference": "CMO No. 51 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-physical-therapy",
+  "name": "BS Physical Therapy",
+  "discipline_group": "Health",
+  "cmo_reference": "CMO No. 2 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-psychology",
+  "name": "BS Psychology",
+  "discipline_group": "Social sciences and communication",
+  "cmo_reference": "CMO No. 34 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-social-work",
+  "name": "BS Social Work",
+  "discipline_group": "Social sciences and communication",
+  "cmo_reference": "CMO No. 40 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "ab-communication",
+  "name": "AB Communication",
+  "discipline_group": "Social sciences and communication",
+  "cmo_reference": "CMO No. 20 s. 2011",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-tourism-management",
+  "name": "BS Tourism Management",
+  "discipline_group": "Tourism and hospitality",
+  "cmo_reference": "CMO No. 62 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-hospitality-management",
+  "name": "BS Hospitality Management",
+  "discipline_group": "Tourism and hospitality",
+  "cmo_reference": "CMO No. 62 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-civil-engineering",
+  "name": "BS Civil Engineering",
+  "discipline_group": "Engineering and architecture",
+  "cmo_reference": "CMO No. 85 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-electrical-engineering",
+  "name": "BS Electrical Engineering",
+  "discipline_group": "Engineering and architecture",
+  "cmo_reference": "CMO No. 84 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-mechanical-engineering",
+  "name": "BS Mechanical Engineering",
+  "discipline_group": "Engineering and architecture",
+  "cmo_reference": "CMO No. 111 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-electronics-engineering",
+  "name": "BS Electronics Engineering",
+  "discipline_group": "Engineering and architecture",
+  "cmo_reference": "CMO No. 112 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-industrial-engineering",
+  "name": "BS Industrial Engineering",
+  "discipline_group": "Engineering and architecture",
+  "cmo_reference": "CMO No. 93 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-chemical-engineering",
+  "name": "BS Chemical Engineering",
+  "discipline_group": "Engineering and architecture",
+  "cmo_reference": "CMO No. 81 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-architecture",
+  "name": "BS Architecture",
+  "discipline_group": "Engineering and architecture",
+  "cmo_reference": "CMO No. 61 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-criminology",
+  "name": "BS Criminology",
+  "discipline_group": "Criminology and law",
+  "cmo_reference": "CMO No. 20 s. 2013",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-legal-management",
+  "name": "BS Legal Management",
+  "discipline_group": "Criminology and law",
+  "cmo_reference": "CMO No. 53 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-agriculture",
+  "name": "BS Agriculture",
+  "discipline_group": "Natural and agricultural sciences",
+  "cmo_reference": "CMO No. 70 s. 2012",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-environmental-science",
+  "name": "BS Environmental Science",
+  "discipline_group": "Natural and agricultural sciences",
+  "cmo_reference": "CMO No. 27 s. 2017",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-food-technology",
+  "name": "BS Food Technology",
+  "discipline_group": "Natural and agricultural sciences",
+  "cmo_reference": "CMO No. 4 s. 2012",
+  "cmo_reference_verified": false
+ },
+ {
+  "id": "bs-biology",
+  "name": "BS Biology",
+  "discipline_group": "Natural and agricultural sciences",
+  "cmo_reference": "CMO No. 9 s. 2008",
+  "cmo_reference_verified": false
+ }
+]
