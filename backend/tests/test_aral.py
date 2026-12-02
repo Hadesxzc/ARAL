@@ -183,7 +183,9 @@ def test_every_competency_has_a_fallback_course():
 def test_report_has_baselines_and_versions():
     r = client.get("/api/model/report").json()
     assert set(r["baselines"]) == {"training_mean", "occupation_mean", "ridge"}
-    assert set(r["feature_set_versions"]) == {"program_and_occupation", "program_and_competencies", "all_features"}
+    assert set(r["feature_set_versions"]) == {"program_and_occupation", "program_and_competencies",
+                                              "occupation_and_competencies", "all_features"}
+    assert r["program_added_value"]["evidence"] in {"weak", "supported"}
 
 
 # -- live preview and explorers -------------------------------------------------------

@@ -119,7 +119,7 @@ export default function Jobs() {
             </p>
           </div>
         </div>
-        <aside className="border-t xl:sticky xl:top-0 xl:h-screen xl:overflow-y-auto xl:border-t-0 xl:border-l scroll-thin">
+        <aside className="border-t xl:sticky xl:top-16 xl:h-[calc(100vh-4rem)] xl:overflow-y-auto xl:border-t-0 xl:border-l scroll-thin">
           {current && <JobDetailPanel code={current} />}
         </aside>
       </div>

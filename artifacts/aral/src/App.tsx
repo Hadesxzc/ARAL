@@ -2,6 +2,7 @@ import { Switch, Route, Redirect, Router as WouterRouter } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import NotFound from "@/pages/not-found";
 import Workspace from "@/pages/workspace";
+import Landing from "@/pages/landing";
 import Jobs from "@/pages/jobs";
 import Programs from "@/pages/programs";
 import Method from "@/pages/about";
@@ -12,14 +13,14 @@ const queryClient = new QueryClient({ defaultOptions: { queries: { staleTime: 5 
 function Router() {
   return (
     <Switch>
-      <Route path="/" component={Workspace} />
+      <Route path="/" component={Landing} />
+      <Route path="/assessment" component={Workspace} />
       <Route path="/jobs" component={Jobs} />
       <Route path="/programs" component={Programs} />
       <Route path="/model" component={Model} />
-      <Route path="/method" component={Method} />
-      <Route path="/assessment"><Redirect to="/" /></Route>
-      <Route path="/results"><Redirect to="/" /></Route>
-      <Route path="/about"><Redirect to="/method" /></Route>
+      <Route path="/about" component={Method} />
+      <Route path="/results"><Redirect to="/assessment" /></Route>
+      <Route path="/method"><Redirect to="/about" /></Route>
       <Route path="/admin"><Redirect to="/model" /></Route>
       <Route component={NotFound} />
     </Switch>

@@ -1,6 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { useState, type ReactNode } from "react";
 import { useQuery } from "@tanstack/react-query";
+import { Link } from "wouter";
 import { api } from "@/lib/api";
 import { Page, Card, SectionTitle, SimulatedNote } from "@/components/site";
 import { fixed, KIND_LABEL, MODEL_LABEL } from "@/lib/format";
@@ -10,6 +11,7 @@ const ci = (c?: number[]) => (c ? `${c[0].toFixed(3)} to ${c[1].toFixed(3)}` : "
 const VERSION_LABEL: Record<string, string> = {
   program_and_occupation: "Program and occupation",
   program_and_competencies: "Program and competencies",
+  occupation_and_competencies: "Occupation and competencies",
   all_features: "All features",
 };
 const BASELINE_LABEL: Record<string, string> = {
@@ -88,8 +90,9 @@ export default function Model() {
   return (
     <Page className="pb-16">
       <header className="enter pt-8 pb-8">
-        <p className="text-sm text-ink-3">Objective 2 · Model development and validation</p>
-        <h1 className="mt-2 text-[24px] font-medium leading-[1.25]">How well the model predicts</h1>
+        <Link href="/about" className="text-sm text-ink-3 hover:text-accent">← About</Link>
+        <p className="mt-4 text-sm text-ink-3">Objective 2 · Model development and validation</p>
+        <h1 className="font-display mt-2 text-[36px] font-semibold leading-[1.15] tracking-[-0.01em]">How well the model predicts</h1>
         <SimulatedNote className="mt-4 max-w-[44rem]" />
       </header>
 
@@ -160,6 +163,15 @@ export default function Model() {
           (95% CI {ci(r.competency_added_value.rmse.ci95)}), a{" "}
           {(r.competency_added_value.relative_rmse_improvement * 100).toFixed(0)}% reduction.
         </p>
+        {r.program_added_value && (
+          <p className="mt-2 max-w-[48rem] text-sm text-ink-2">
+            Adding the degree program to occupation and competencies lowers test RMSE by{" "}
+            <span className="num text-ink">{fixed(r.program_added_value.rmse.improvement, 4)}</span>{" "}
+            (95% CI {ci(r.program_added_value.rmse.ci95)}), a{" "}
+            {(r.program_added_value.relative_rmse_improvement * 100).toFixed(1)}% reduction. Evidence that the degree
+            matters once the job is known: <span className="text-ink">{r.program_added_value.evidence}</span>.
+          </p>
+        )}
       </Block>
 
       <Block title="Global SHAP importance" meta="Mean absolute SHAP value across training respondents">

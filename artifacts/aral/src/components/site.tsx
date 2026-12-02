@@ -1,23 +1,20 @@
 import { useState, type ComponentProps, type ReactNode } from "react";
 import { Link, useLocation } from "wouter";
-import { BookOpen, Briefcase, ClipboardCheck, GraduationCap, LineChart, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const NAV = [
-  { href: "/", label: "Assessment", icon: ClipboardCheck },
-  { href: "/jobs", label: "Jobs", icon: Briefcase },
-  { href: "/programs", label: "Programs", icon: GraduationCap },
-];
-const NAV_RESEARCH = [
-  { href: "/model", label: "Model", icon: LineChart },
-  { href: "/method", label: "How it works", icon: BookOpen },
+  { href: "/assessment", label: "Assessment", match: ["/assessment"] },
+  { href: "/jobs", label: "Jobs", match: ["/jobs"] },
+  { href: "/programs", label: "Programs", match: ["/programs"] },
+  { href: "/about", label: "About", match: ["/about", "/model"] },
 ];
 
 export function Logo() {
   return (
     <Link href="/" className="flex items-center rounded-md" aria-label="ARAL home">
       {/* Wordmark from brand/logo/final/aral-wordmark-reversed.svg; the wedge is the accent. */}
-      <svg height="22" viewBox="0 0 393 173.5" aria-hidden className="w-auto">
+      <svg height="30" viewBox="0 0 393 173.5" aria-hidden className="w-auto">
         <g transform="translate(23,-16)" fill="var(--color-ink)">
           <path fillRule="evenodd" d="M0,128a61.5,61.5 0 1,0 123,0a61.5,61.5 0 1,0 -123,0ZM27,128a34.5,34.5 0 1,0 69,0a34.5,34.5 0 1,0 -69,0Z" />
           <rect x="97" y="68" width="26" height="120" />
@@ -36,73 +33,49 @@ export function Logo() {
   );
 }
 
-function NavItem({ href, label, icon: Icon, onClick }: { href: string; label: string; icon: typeof Menu; onClick?: () => void }) {
+function NavItem({ href, label, match, onClick, mobile }: { href: string; label: string; match: string[]; onClick?: () => void; mobile?: boolean }) {
   const [location] = useLocation();
-  const active = location === href;
+  const active = match.includes(location);
   return (
     <Link
       href={href}
       onClick={onClick}
+      aria-current={active ? "page" : undefined}
       className={cn(
-        "flex h-8 items-center gap-2.5 rounded-lg px-2.5 text-[13px] transition-colors duration-150",
-        active ? "bg-raised text-ink" : "text-ink-2 hover:bg-raised/60 hover:text-ink",
+        "text-[14px] whitespace-nowrap transition-colors duration-150",
+        mobile
+          ? cn("flex h-10 items-center rounded-lg px-3", active ? "bg-raised text-ink" : "text-ink-2 hover:bg-raised/60")
+          : cn("relative flex h-16 items-center px-1",
+              active ? "text-ink after:absolute after:inset-x-0 after:bottom-[-1px] after:h-[2px] after:rounded-full after:bg-accent"
+                     : "text-ink-2 hover:text-ink"),
       )}
     >
-      <Icon size={16} strokeWidth={1.5} className={active ? "text-accent" : "text-ink-3"} />
       {label}
     </Link>
-  );
-}
-
-function SidebarBody({ onNavigate }: { onNavigate?: () => void }) {
-  return (
-    <>
-      <nav className="flex flex-col gap-0.5">
-        {NAV.map((n) => <NavItem key={n.href} {...n} onClick={onNavigate} />)}
-      </nav>
-      <p className="mt-6 mb-2 px-2.5 text-[12px] text-ink-3">For researchers</p>
-      <nav className="flex flex-col gap-0.5">
-        {NAV_RESEARCH.map((n) => <NavItem key={n.href} {...n} onClick={onNavigate} />)}
-      </nav>
-    </>
-  );
-}
-
-function SidebarFooter() {
-  return (
-    <div className="mt-auto border-t px-2.5 pt-4 text-[12px] leading-[1.5] text-ink-3">
-      <p className="flex items-center gap-2 text-ink-2">
-        <span className="size-1.5 rounded-full bg-accent" />
-        Prototype
-      </p>
-      <p className="mt-1">Trained on simulated survey answers until the graduate survey is collected.</p>
-      <p className="mt-3">BS Computer Science thesis · University of Saint Louis Tuguegarao</p>
-    </div>
   );
 }
 
 export function AppShell({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="min-h-screen lg:pl-[240px]">
-      <aside className="fixed inset-y-0 left-0 hidden w-[240px] flex-col border-r bg-sidebar px-3 pt-4 pb-4 lg:flex">
-        <div className="mb-6 px-2.5"><Logo /></div>
-        <SidebarBody />
-        <SidebarFooter />
-      </aside>
-
-      <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b bg-sidebar px-4 lg:hidden">
-        <Logo />
-        <button className="flex size-9 items-center justify-center rounded-lg text-ink-2 hover:bg-raised"
-          aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((v) => !v)}>
-          {open ? <X size={18} strokeWidth={1.5} /> : <Menu size={18} strokeWidth={1.5} />}
-        </button>
-      </header>
-      {open && (
-        <div className="fixed inset-x-0 top-14 z-40 border-b bg-sidebar px-3 py-3 lg:hidden">
-          <SidebarBody onNavigate={() => setOpen(false)} />
+    <div className="min-h-screen">
+      <header className="sticky top-0 z-40 border-b bg-page/90 backdrop-blur-md">
+        <div className="flex h-16 items-center justify-between px-4 sm:px-6">
+          <Logo />
+          <nav aria-label="Main" className="hidden items-center gap-7 md:flex">
+            {NAV.map((n) => <NavItem key={n.href} {...n} />)}
+          </nav>
+          <button className="flex size-9 items-center justify-center rounded-lg text-ink-2 hover:bg-raised md:hidden"
+            aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+            {open ? <X size={18} strokeWidth={1.5} /> : <Menu size={18} strokeWidth={1.5} />}
+          </button>
         </div>
-      )}
+        {open && (
+          <nav aria-label="Main" className="flex flex-col gap-0.5 border-t px-3 py-3 md:hidden">
+            {NAV.map((n) => <NavItem key={n.href} {...n} mobile onClick={() => setOpen(false)} />)}
+          </nav>
+        )}
+      </header>
 
       {children}
     </div>

@@ -1,6 +1,6 @@
 kind = "web"
 previewPath = "/"
-title = "ARAL — Automation Risk Assessment"
+title = "ARAL — Generative AI Exposure Assessment"
 version = "1.0.0"
 id = "artifacts/aral"
 router = "path"

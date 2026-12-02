@@ -1,4 +1,6 @@
 import type { ReactNode } from "react";
+import { Link } from "wouter";
+import { ArrowRight } from "lucide-react";
 import { Page, Card } from "@/components/site";
 import { TaskBand } from "@/components/exposure";
 
@@ -43,13 +45,31 @@ export default function Method() {
     <Page className="pb-16">
       <header className="enter pt-8 pb-8">
         <p className="text-sm text-ink-3">Design Science Research · Peffers et al.</p>
-        <h1 className="mt-2 max-w-[44rem] text-[24px] font-medium leading-[1.25]">How ARAL works</h1>
+        <h1 className="font-display mt-2 max-w-[44rem] text-[36px] font-semibold leading-[1.15] tracking-[-0.01em]">How ARAL works</h1>
         <p className="mt-4 max-w-[44rem] text-[17px] leading-[1.6] text-ink-2">
           ARAL is the artifact of the study and the means of answering its questions. The work runs in four phases,
           each tied to one specific objective. When an evaluation check is not met, the work returns to the phase that
           needs revision.
         </p>
       </header>
+
+      <div className="mb-8 grid gap-3 md:grid-cols-2">
+        <Link href="/model" className="group flex items-center justify-between gap-4 rounded-2xl border bg-card p-5 transition-colors hover:border-line-strong">
+          <span>
+            <span className="block text-[12px] text-ink-3">For researchers</span>
+            <span className="mt-1 block font-medium text-ink">Model validation</span>
+            <span className="mt-1 block text-sm text-ink-2">Model selection, test error against baselines, SHAP results, and sensitivity checks.</span>
+          </span>
+          <ArrowRight size={18} strokeWidth={1.5} className="shrink-0 text-ink-3 transition-transform group-hover:translate-x-0.5 group-hover:text-accent" />
+        </Link>
+        <div className="rounded-2xl border bg-raised p-5">
+          <span className="flex items-center gap-2 text-[12px] text-ink-2"><span className="size-1.5 rounded-full bg-accent" />Prototype</span>
+          <p className="mt-1 text-sm text-ink-2">
+            The model is trained on simulated survey answers until the graduate survey is collected. BS Computer Science
+            thesis, University of Saint Louis Tuguegarao.
+          </p>
+        </div>
+      </div>
 
       <ol className="grid gap-px overflow-hidden rounded-2xl border bg-line md:grid-cols-2 lg:grid-cols-4">
         {PHASES.map((p) => (
@@ -67,7 +87,7 @@ export default function Method() {
       <div className="mt-10">
         <Section title="The score">
           <p>
-            Automation vulnerability is the share of a graduate's working time spent on tasks exposed to large
+            Generative AI exposure is the share of a graduate's working time spent on tasks exposed to large
             language models. It measures exposure, not the likelihood of losing a job.
           </p>
           <Card className="p-5">

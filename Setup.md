@@ -1,10 +1,10 @@
 # ARAL
 
-**ARAL: A Machine Learning-Based System for Automation Vulnerability Assessment and Upskilling Recommendation for Filipino Graduates**
+**ARAL: A Machine Learning-Based System for Generative AI Exposure Assessment and Upskilling Recommendation for Filipino Graduates**
 BS Computer Science thesis prototype, University of Saint Louis Tuguegarao.
 Gasmen, Ignacio, Maddara, Tarayao.
 
-ARAL estimates the share of a graduate's working time spent on tasks a large language model could speed up (automation vulnerability: exposure, not job loss), explains the estimate with SHAP, ranks competency gaps, and recommends courses from a curated catalog.
+ARAL estimates the share of a graduate's working time spent on tasks a large language model could speed up (generative AI exposure, not job loss), explains the estimate with SHAP, ranks competency gaps, and recommends courses from a curated catalog.
 
 ## What is real and what is simulated
 

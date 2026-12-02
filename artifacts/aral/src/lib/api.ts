@@ -128,7 +128,7 @@ export interface Assessment {
     tasks: { id: number; text: string; exposure: Exposure; share: number | null }[];
   };
   comparison: { program_mean: number };
-  notes: { simulated_data: boolean; competency_evidence: "weak" | "supported" };
+  notes: { simulated_data: boolean; competency_evidence: "weak" | "supported"; program_evidence: "weak" | "supported" };
 }
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {

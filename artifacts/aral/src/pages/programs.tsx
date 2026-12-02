@@ -107,7 +107,7 @@ export default function Programs() {
   return (
     <AppShell>
       <div className="lg:grid lg:grid-cols-[340px_minmax(0,1fr)]">
-        <aside className="border-b lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto lg:border-r lg:border-b-0 scroll-thin">
+        <aside className="border-b lg:sticky lg:top-16 lg:h-[calc(100vh-4rem)] lg:overflow-y-auto lg:border-r lg:border-b-0 scroll-thin">
           <div className="flex h-14 items-center border-b px-5">
             <h1 className="text-[15px] font-medium text-ink">Programs</h1>
           </div>

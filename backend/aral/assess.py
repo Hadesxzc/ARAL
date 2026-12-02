@@ -116,5 +116,6 @@ def run(program_id: str, psoc_code: str, ratings: dict[str, int], preview: bool 
         "recommendations": recs,
         "occupation_profile": occupation_profile(psoc_code, bundle),
         "comparison": {"program_mean": float(bundle["program_means"].get(program_id, np.nan))},
-        "notes": {"simulated_data": bundle["simulated"], "competency_evidence": bundle["competency_evidence"]},
+        "notes": {"simulated_data": bundle["simulated"], "competency_evidence": bundle["competency_evidence"],
+                  "program_evidence": bundle.get("program_evidence", "weak")},
     }

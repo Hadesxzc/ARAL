@@ -174,6 +174,7 @@ def main() -> None:
     versions, version_preds = {}, {}
     for name, feats in (("program_and_occupation", dict(use_competencies=False)),
                         ("program_and_competencies", dict(use_occupation=False)),
+                        ("occupation_and_competencies", dict(use_program=False)),
                         ("all_features", {})):
         pipe = make_pipeline(selected, **feats).set_params(**params)
         cv = -np.mean(cross_val_score_rmse(pipe, X_tr, y_tr, folds))
@@ -183,6 +184,10 @@ def main() -> None:
     added = paired_bootstrap(y_te, version_preds["program_and_occupation"], version_preds["all_features"], rng)
     rel = added["rmse"]["improvement"] / versions["program_and_occupation"]["test"]["rmse"]
     competency_evidence = "weak" if (added["rmse"]["ci95"][0] <= 0 or rel < 0.05) else "supported"
+    # Does the degree add anything once the job and skill ratings are known?
+    prog_added = paired_bootstrap(y_te, version_preds["occupation_and_competencies"], version_preds["all_features"], rng)
+    prog_rel = prog_added["rmse"]["improvement"] / versions["occupation_and_competencies"]["test"]["rmse"]
+    program_evidence = "weak" if (prog_added["rmse"]["ci95"][0] <= 0 or prog_rel < 0.02) else "supported"
 
     # 6. SHAP ---------------------------------------------------------------------------
     Xe_tr = enc_tr.transform(X_tr)
@@ -339,6 +344,7 @@ def main() -> None:
         "pipeline": final, "kind": selected, "background": background, "base_value": base_value,
         "competency_stats": comp_stats, "occupation_profiles": occ_profiles,
         "program_means": program_means, "competency_evidence": competency_evidence,
+        "program_evidence": program_evidence,
         "target": TARGET, "simulated": bool(screening.get("simulated")),
     }
     joblib.dump(bundle, MODEL_DIR / "aral_model.joblib", compress=3)
@@ -357,6 +363,7 @@ def main() -> None:
         "by_discipline_group": by_group,
         "feature_set_versions": versions,
         "competency_added_value": {**added, "relative_rmse_improvement": float(rel), "evidence": competency_evidence},
+        "program_added_value": {**prog_added, "relative_rmse_improvement": float(prog_rel), "evidence": program_evidence},
         "shap": {"base_value": base_value, "global_importance": importance[:25],
                  "n_lower_exposure": int(sum(s["lower_exposure"] for s in comp_stats.values())),
                  "cutoff_sensitivity": cutoff_sensitivity},
@@ -367,6 +374,7 @@ def main() -> None:
     }
     (MODEL_DIR / "report.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     print(json.dumps({"test": test["selected"], "model_check_met": passes, "competency_evidence": competency_evidence,
+                      "program_evidence": program_evidence,
                       "versions": {k: round(v["test"]["rmse"], 4) for k, v in versions.items()},
                       "n_lower_exposure": report["shap"]["n_lower_exposure"]}, indent=1))
     print(f"done in {report['runtime_seconds']}s")

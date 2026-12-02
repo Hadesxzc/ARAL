@@ -24,7 +24,7 @@ PREVIEW_LIMIT = int(os.environ.get("ARAL_PREVIEW_LIMIT", "600"))  # live preview
 RATE_WINDOW_S = 600
 
 app = FastAPI(title="ARAL API", version="2.0.0",
-              description="Automation vulnerability assessment and upskilling recommendation for Filipino graduates")
+              description="Generative AI exposure assessment and upskilling recommendation for Filipino graduates")
 origins = [o.strip() for o in os.environ.get(
     "ALLOWED_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173").split(",") if o.strip()]
 app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"], allow_headers=["Content-Type"])

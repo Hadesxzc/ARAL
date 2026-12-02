@@ -316,7 +316,7 @@ function SkillRow({ label, statement, value, missing, onRate }: {
 
 function EmptyResult() {
   return (
-    <div className="mx-auto flex max-w-[34rem] flex-col justify-center py-16 lg:min-h-[calc(100vh-56px)] lg:py-0">
+    <div className="mx-auto flex max-w-[34rem] flex-col justify-center py-16 lg:min-h-[calc(100vh-64px)] lg:py-0">
       <h2 className="text-[22px] font-medium leading-[1.3] text-ink">
         See how much of your work AI tools could speed up, and what to learn next
       </h2>
@@ -444,7 +444,7 @@ function Pending({ rated, total, hasJob }: { rated: number; total: number; hasJo
     { done: total > 0 && left === 0, text: total ? `Rate your skills (${rated} of ${total})` : "Rate your skills" },
   ];
   return (
-    <div className="mx-auto flex max-w-[34rem] flex-col justify-center py-16 lg:min-h-[calc(100vh-56px)] lg:py-0">
+    <div className="mx-auto flex max-w-[34rem] flex-col justify-center py-16 lg:min-h-[calc(100vh-64px)] lg:py-0">
       <section className="enter rounded-2xl border bg-card p-6">
         <h2 className="text-[20px] leading-[1.35] font-medium text-ink">
           {!hasJob ? "Choose your job to continue" : `Rate ${left} more ${left === 1 ? "skill" : "skills"} to see your result`}
@@ -474,7 +474,6 @@ function Results({ a, typed, courses }: { a: Assessment; typed: string; courses:
   const prof = a.occupation_profile;
   const jobName = typed || a.occupation.title;
   const vsJob = compare(a.score, prof.mean_score);
-  const vsProgram = compare(a.score, a.comparison.program_mean);
 
   return (
     <div className="space-y-4">
@@ -483,7 +482,7 @@ function Results({ a, typed, courses }: { a: Assessment; typed: string; courses:
         <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] xl:gap-10">
           <div>
             <p className="text-[13px] text-ink-2">Your result</p>
-            <p className="num mt-2 text-[64px] leading-none font-medium text-accent">{pct(a.score)}</p>
+            <p className="font-display mt-2 text-[72px] leading-none font-semibold tracking-[-0.02em] text-accent tabular-nums">{pct(a.score)}</p>
             <p className="mt-4 text-[16px] leading-[1.5] text-ink">
               of your work time is likely spent on tasks that AI tools could speed up.
             </p>
@@ -500,9 +499,12 @@ function Results({ a, typed, courses }: { a: Assessment; typed: string; courses:
               </dd>
             </div>
             <div className="rounded-xl border bg-raised p-4">
-              <dt className="text-[12px] text-ink-3">Others from your degree</dt>
+              <dt className="text-[12px] text-ink-3">{a.program.name} graduates, all jobs</dt>
               <dd className="num mt-1 text-[22px] text-ink">{pct(a.comparison.program_mean)}</dd>
-              <dd className="mt-1 text-[12px] text-ink-2">{vsProgram && `You are ${vsProgram} the average ${a.program.name} graduate`}</dd>
+              <dd className="mt-1 text-[12px] text-ink-2">
+                For context only. Most of them work in other jobs, so this is not your comparison. Your result is
+                driven by your job.
+              </dd>
             </div>
           </dl>
         </div>
@@ -535,6 +537,11 @@ function Results({ a, typed, courses }: { a: Assessment; typed: string; courses:
             <p>
               We start from the average graduate in our data and add what is different about you. Your job usually
               matters most, because it decides which tasks fill your working hours.
+            </p>
+            <p>
+              <span className="text-ink">Your degree</span> is a small adjustment: people with your degree may do this
+              job a bit differently, for example taking on more technical tasks.
+              {a.notes.program_evidence === "weak" && " In our data it adds little once your job is known."}
             </p>
             <p>
               <span className="text-ink">Orange bars</span> pushed your result up. <span className="text-ink">Grey bars</span> pulled it down.
@@ -641,10 +648,8 @@ export default function Workspace() {
 
       <div className="lg:grid lg:grid-cols-[460px_minmax(0,1fr)] xl:grid-cols-[520px_minmax(0,1fr)]">
         {/* Inputs */}
-        <aside className="border-b lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto lg:border-r lg:border-b-0 scroll-thin">
-          <div className="flex h-14 items-center border-b px-6">
-            <h1 className="text-[15px] font-medium text-ink">Assessment</h1>
-          </div>
+        <aside className="border-b lg:sticky lg:top-16 lg:h-[calc(100vh-4rem)] lg:overflow-y-auto lg:border-r lg:border-b-0 scroll-thin">
+          <h1 className="sr-only">Assessment</h1>
 
           <Step n={1} title="Your degree" done={!!programId}>
             <select value={programId} onChange={(e) => onProgram(e.target.value)}
